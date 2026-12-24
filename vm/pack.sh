@@ -16,7 +16,7 @@ if [ "$kernel" = debian ]; then
   xz -dq /tmp/root/*.ko.xz 2>/dev/null || true
 else
   kdir=/k/$kernel
-  cp "$kdir"/arch/*/boot/*Image "$out/kernel-$kernel"
+  cp "$(ls "$kdir"/arch/*/boot/*Image | head -1)" "$out/kernel-$kernel"  # x86 lists it twice (arch/x86_64 is a link)
 fi
 make -s -C /tmp/src module KDIR="$kdir" W=1
 make -s -C /tmp/src programs LDFLAGS=-static
