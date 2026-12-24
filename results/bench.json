@@ -1,0 +1,5815 @@
+{
+ "guest": "6.12.122+deb13-arm64 #1 SMP Debian 6.12.122-1 (2026-12-15) aarch64, 4 CPUs",
+ "summary": [
+  {
+   "test": "throughput",
+   "way": "write_read",
+   "size": 64,
+   "runs": 5,
+   "records_per_s": {
+    "median": 4017786,
+    "min": 3946126,
+    "max": 4081762
+   }
+  },
+  {
+   "test": "latency",
+   "way": "write_read",
+   "size": 64,
+   "runs": 5,
+   "p50_ns": {
+    "median": 10459,
+    "min": 10416,
+    "max": 10958
+   },
+   "p99_ns": {
+    "median": 15709,
+    "min": 15083,
+    "max": 16875
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "write_read64",
+   "size": 64,
+   "runs": 5,
+   "records_per_s": {
+    "median": 3771252,
+    "min": 3695600,
+    "max": 3966921
+   }
+  },
+  {
+   "test": "latency",
+   "way": "write_read64",
+   "size": 64,
+   "runs": 5,
+   "p50_ns": {
+    "median": 10792,
+    "min": 10625,
+    "max": 10959
+   },
+   "p99_ns": {
+    "median": 15625,
+    "min": 15291,
+    "max": 43792
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap",
+   "size": 64,
+   "runs": 5,
+   "records_per_s": {
+    "median": 4169947,
+    "min": 4021901,
+    "max": 4189632
+   }
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap",
+   "size": 64,
+   "runs": 5,
+   "p50_ns": {
+    "median": 10541,
+    "min": 10458,
+    "max": 10917
+   },
+   "p99_ns": {
+    "median": 15750,
+    "min": 13750,
+    "max": 41917
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap_spin",
+   "size": 64,
+   "runs": 5,
+   "records_per_s": {
+    "median": 4966968,
+    "min": 4928536,
+    "max": 5062237
+   }
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap_spin",
+   "size": 64,
+   "runs": 5,
+   "p50_ns": {
+    "median": 167,
+    "min": 166,
+    "max": 167
+   },
+   "p99_ns": {
+    "median": 375,
+    "min": 292,
+    "max": 8125
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "pipe",
+   "size": 64,
+   "runs": 5,
+   "records_per_s": {
+    "median": 4352549,
+    "min": 4289951,
+    "max": 4468001
+   }
+  },
+  {
+   "test": "latency",
+   "way": "pipe",
+   "size": 64,
+   "runs": 5,
+   "p50_ns": {
+    "median": 10542,
+    "min": 10208,
+    "max": 11042
+   },
+   "p99_ns": {
+    "median": 15500,
+    "min": 15000,
+    "max": 15542
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "shm_eventfd",
+   "size": 64,
+   "runs": 5,
+   "records_per_s": {
+    "median": 4584521,
+    "min": 4515699,
+    "max": 4711257
+   }
+  },
+  {
+   "test": "latency",
+   "way": "shm_eventfd",
+   "size": 64,
+   "runs": 5,
+   "p50_ns": {
+    "median": 10375,
+    "min": 10167,
+    "max": 10667
+   },
+   "p99_ns": {
+    "median": 15500,
+    "min": 14958,
+    "max": 79625
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "shm_spin",
+   "size": 64,
+   "runs": 5,
+   "records_per_s": {
+    "median": 18155112,
+    "min": 16950256,
+    "max": 18386983
+   }
+  },
+  {
+   "test": "latency",
+   "way": "shm_spin",
+   "size": 64,
+   "runs": 5,
+   "p50_ns": {
+    "median": 83,
+    "min": 83,
+    "max": 83
+   },
+   "p99_ns": {
+    "median": 833,
+    "min": 625,
+    "max": 2417
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read",
+   "size": 64,
+   "runs": 5,
+   "records_per_s": {
+    "median": 5853107,
+    "min": 5813708,
+    "max": 6204493
+   }
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read",
+   "size": 64,
+   "runs": 5,
+   "p50_ns": {
+    "median": 20750,
+    "min": 7042,
+    "max": 35167
+   },
+   "p99_ns": {
+    "median": 69375,
+    "min": 12500,
+    "max": 95083
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read64",
+   "size": 64,
+   "runs": 5,
+   "records_per_s": {
+    "median": 13657596,
+    "min": 13468407,
+    "max": 13841799
+   }
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read64",
+   "size": 64,
+   "runs": 5,
+   "p50_ns": {
+    "median": 9125,
+    "min": 7750,
+    "max": 37041
+   },
+   "p99_ns": {
+    "median": 23292,
+    "min": 12167,
+    "max": 87833
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap",
+   "size": 64,
+   "runs": 5,
+   "records_per_s": {
+    "median": 17908917,
+    "min": 17426604,
+    "max": 18681884
+   }
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap",
+   "size": 64,
+   "runs": 5,
+   "p50_ns": {
+    "median": 34375,
+    "min": 8417,
+    "max": 37083
+   },
+   "p99_ns": {
+    "median": 73333,
+    "min": 11333,
+    "max": 90958
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap_spin",
+   "size": 64,
+   "runs": 5,
+   "records_per_s": {
+    "median": 17201166,
+    "min": 15497120,
+    "max": 20095690
+   }
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap_spin",
+   "size": 64,
+   "runs": 5,
+   "p50_ns": {
+    "median": 208,
+    "min": 167,
+    "max": 208
+   },
+   "p99_ns": {
+    "median": 250,
+    "min": 209,
+    "max": 292
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "write_read",
+   "size": 256,
+   "runs": 5,
+   "records_per_s": {
+    "median": 3913858,
+    "min": 3859846,
+    "max": 3924233
+   }
+  },
+  {
+   "test": "latency",
+   "way": "write_read",
+   "size": 256,
+   "runs": 5,
+   "p50_ns": {
+    "median": 10833,
+    "min": 10375,
+    "max": 10916
+   },
+   "p99_ns": {
+    "median": 15667,
+    "min": 15166,
+    "max": 16041
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "write_read64",
+   "size": 256,
+   "runs": 5,
+   "records_per_s": {
+    "median": 2356346,
+    "min": 2338325,
+    "max": 2406489
+   }
+  },
+  {
+   "test": "latency",
+   "way": "write_read64",
+   "size": 256,
+   "runs": 5,
+   "p50_ns": {
+    "median": 10667,
+    "min": 10291,
+    "max": 11083
+   },
+   "p99_ns": {
+    "median": 15584,
+    "min": 15333,
+    "max": 46292
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap",
+   "size": 256,
+   "runs": 5,
+   "records_per_s": {
+    "median": 2341961,
+    "min": 2232244,
+    "max": 2347877
+   }
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap",
+   "size": 256,
+   "runs": 5,
+   "p50_ns": {
+    "median": 10542,
+    "min": 10167,
+    "max": 10583
+   },
+   "p99_ns": {
+    "median": 15500,
+    "min": 15000,
+    "max": 21500
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap_spin",
+   "size": 256,
+   "runs": 5,
+   "records_per_s": {
+    "median": 3934604,
+    "min": 3836030,
+    "max": 4030823
+   }
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap_spin",
+   "size": 256,
+   "runs": 5,
+   "p50_ns": {
+    "median": 250,
+    "min": 209,
+    "max": 250
+   },
+   "p99_ns": {
+    "median": 625,
+    "min": 541,
+    "max": 2375
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "pipe",
+   "size": 256,
+   "runs": 5,
+   "records_per_s": {
+    "median": 3364168,
+    "min": 3323045,
+    "max": 3398076
+   }
+  },
+  {
+   "test": "latency",
+   "way": "pipe",
+   "size": 256,
+   "runs": 5,
+   "p50_ns": {
+    "median": 10541,
+    "min": 10458,
+    "max": 10667
+   },
+   "p99_ns": {
+    "median": 15666,
+    "min": 15125,
+    "max": 16750
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "shm_eventfd",
+   "size": 256,
+   "runs": 5,
+   "records_per_s": {
+    "median": 3207997,
+    "min": 3148457,
+    "max": 3278885
+   }
+  },
+  {
+   "test": "latency",
+   "way": "shm_eventfd",
+   "size": 256,
+   "runs": 5,
+   "p50_ns": {
+    "median": 10459,
+    "min": 10333,
+    "max": 10666
+   },
+   "p99_ns": {
+    "median": 15458,
+    "min": 15084,
+    "max": 15666
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "shm_spin",
+   "size": 256,
+   "runs": 5,
+   "records_per_s": {
+    "median": 9121599,
+    "min": 8452767,
+    "max": 9588282
+   }
+  },
+  {
+   "test": "latency",
+   "way": "shm_spin",
+   "size": 256,
+   "runs": 5,
+   "p50_ns": {
+    "median": 83,
+    "min": 83,
+    "max": 84
+   },
+   "p99_ns": {
+    "median": 1042,
+    "min": 958,
+    "max": 4125
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read",
+   "size": 256,
+   "runs": 5,
+   "records_per_s": {
+    "median": 5336791,
+    "min": 5243125,
+    "max": 5361184
+   }
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read",
+   "size": 256,
+   "runs": 5,
+   "p50_ns": {
+    "median": 9084,
+    "min": 5875,
+    "max": 35375
+   },
+   "p99_ns": {
+    "median": 14209,
+    "min": 13792,
+    "max": 82458
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read64",
+   "size": 256,
+   "runs": 5,
+   "records_per_s": {
+    "median": 10491553,
+    "min": 9918372,
+    "max": 10844796
+   }
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read64",
+   "size": 256,
+   "runs": 5,
+   "p50_ns": {
+    "median": 27375,
+    "min": 6875,
+    "max": 36125
+   },
+   "p99_ns": {
+    "median": 68333,
+    "min": 13875,
+    "max": 93417
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap",
+   "size": 256,
+   "runs": 5,
+   "records_per_s": {
+    "median": 8972402,
+    "min": 8112473,
+    "max": 9912052
+   }
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap",
+   "size": 256,
+   "runs": 5,
+   "p50_ns": {
+    "median": 24792,
+    "min": 7292,
+    "max": 35084
+   },
+   "p99_ns": {
+    "median": 65458,
+    "min": 13041,
+    "max": 77459
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap_spin",
+   "size": 256,
+   "runs": 5,
+   "records_per_s": {
+    "median": 11298754,
+    "min": 9425720,
+    "max": 11986394
+   }
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap_spin",
+   "size": 256,
+   "runs": 5,
+   "p50_ns": {
+    "median": 208,
+    "min": 208,
+    "max": 209
+   },
+   "p99_ns": {
+    "median": 333,
+    "min": 250,
+    "max": 459
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "write_read",
+   "size": 1024,
+   "runs": 5,
+   "records_per_s": {
+    "median": 4260232,
+    "min": 4150905,
+    "max": 4374750
+   }
+  },
+  {
+   "test": "latency",
+   "way": "write_read",
+   "size": 1024,
+   "runs": 5,
+   "p50_ns": {
+    "median": 10833,
+    "min": 10709,
+    "max": 10875
+   },
+   "p99_ns": {
+    "median": 15792,
+    "min": 15458,
+    "max": 16625
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "write_read64",
+   "size": 1024,
+   "runs": 5,
+   "records_per_s": {
+    "median": 2264412,
+    "min": 2230302,
+    "max": 2305393
+   }
+  },
+  {
+   "test": "latency",
+   "way": "write_read64",
+   "size": 1024,
+   "runs": 5,
+   "p50_ns": {
+    "median": 11084,
+    "min": 10584,
+    "max": 11250
+   },
+   "p99_ns": {
+    "median": 15792,
+    "min": 15292,
+    "max": 16125
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap",
+   "size": 1024,
+   "runs": 5,
+   "records_per_s": {
+    "median": 1938061,
+    "min": 1905274,
+    "max": 1956291
+   }
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap",
+   "size": 1024,
+   "runs": 5,
+   "p50_ns": {
+    "median": 10667,
+    "min": 10625,
+    "max": 10834
+   },
+   "p99_ns": {
+    "median": 15833,
+    "min": 15625,
+    "max": 50000
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap_spin",
+   "size": 1024,
+   "runs": 5,
+   "records_per_s": {
+    "median": 2217114,
+    "min": 2209731,
+    "max": 2404100
+   }
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap_spin",
+   "size": 1024,
+   "runs": 5,
+   "p50_ns": {
+    "median": 333,
+    "min": 333,
+    "max": 334
+   },
+   "p99_ns": {
+    "median": 750,
+    "min": 584,
+    "max": 3250
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "pipe",
+   "size": 1024,
+   "runs": 5,
+   "records_per_s": {
+    "median": 2353217,
+    "min": 2339053,
+    "max": 3234263
+   }
+  },
+  {
+   "test": "latency",
+   "way": "pipe",
+   "size": 1024,
+   "runs": 5,
+   "p50_ns": {
+    "median": 10583,
+    "min": 9875,
+    "max": 10875
+   },
+   "p99_ns": {
+    "median": 15708,
+    "min": 15209,
+    "max": 82250
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "shm_eventfd",
+   "size": 1024,
+   "runs": 5,
+   "records_per_s": {
+    "median": 22570497,
+    "min": 21215979,
+    "max": 23540223
+   }
+  },
+  {
+   "test": "latency",
+   "way": "shm_eventfd",
+   "size": 1024,
+   "runs": 5,
+   "p50_ns": {
+    "median": 10417,
+    "min": 10291,
+    "max": 10750
+   },
+   "p99_ns": {
+    "median": 15625,
+    "min": 14958,
+    "max": 17250
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "shm_spin",
+   "size": 1024,
+   "runs": 5,
+   "records_per_s": {
+    "median": 21289207,
+    "min": 19146522,
+    "max": 22795155
+   }
+  },
+  {
+   "test": "latency",
+   "way": "shm_spin",
+   "size": 1024,
+   "runs": 5,
+   "p50_ns": {
+    "median": 83,
+    "min": 83,
+    "max": 84
+   },
+   "p99_ns": {
+    "median": 834,
+    "min": 792,
+    "max": 4666
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read",
+   "size": 1024,
+   "runs": 5,
+   "records_per_s": {
+    "median": 4304167,
+    "min": 4252295,
+    "max": 4318863
+   }
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read",
+   "size": 1024,
+   "runs": 5,
+   "p50_ns": {
+    "median": 29208,
+    "min": 4417,
+    "max": 38334
+   },
+   "p99_ns": {
+    "median": 72875,
+    "min": 12041,
+    "max": 95917
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read64",
+   "size": 1024,
+   "runs": 5,
+   "records_per_s": {
+    "median": 9032886,
+    "min": 8600508,
+    "max": 9157556
+   }
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read64",
+   "size": 1024,
+   "runs": 5,
+   "p50_ns": {
+    "median": 9375,
+    "min": 4250,
+    "max": 38375
+   },
+   "p99_ns": {
+    "median": 61167,
+    "min": 10417,
+    "max": 103292
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap",
+   "size": 1024,
+   "runs": 5,
+   "records_per_s": {
+    "median": 20316971,
+    "min": 15045817,
+    "max": 21999252
+   }
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap",
+   "size": 1024,
+   "runs": 5,
+   "p50_ns": {
+    "median": 29708,
+    "min": 7917,
+    "max": 34500
+   },
+   "p99_ns": {
+    "median": 65291,
+    "min": 14333,
+    "max": 89958
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap_spin",
+   "size": 1024,
+   "runs": 5,
+   "records_per_s": {
+    "median": 16139078,
+    "min": 13079408,
+    "max": 20902635
+   }
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap_spin",
+   "size": 1024,
+   "runs": 5,
+   "p50_ns": {
+    "median": 208,
+    "min": 208,
+    "max": 209
+   },
+   "p99_ns": {
+    "median": 333,
+    "min": 333,
+    "max": 459
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "write_read",
+   "size": 4096,
+   "runs": 5,
+   "records_per_s": {
+    "median": 2323955,
+    "min": 2306385,
+    "max": 2369446
+   }
+  },
+  {
+   "test": "latency",
+   "way": "write_read",
+   "size": 4096,
+   "runs": 5,
+   "p50_ns": {
+    "median": 11250,
+    "min": 10958,
+    "max": 11417
+   },
+   "p99_ns": {
+    "median": 23209,
+    "min": 16084,
+    "max": 88625
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "write_read64",
+   "size": 4096,
+   "runs": 5,
+   "records_per_s": {
+    "median": 2649873,
+    "min": 2536211,
+    "max": 2660724
+   }
+  },
+  {
+   "test": "latency",
+   "way": "write_read64",
+   "size": 4096,
+   "runs": 5,
+   "p50_ns": {
+    "median": 11333,
+    "min": 10958,
+    "max": 11625
+   },
+   "p99_ns": {
+    "median": 16459,
+    "min": 15875,
+    "max": 52292
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap",
+   "size": 4096,
+   "runs": 5,
+   "records_per_s": {
+    "median": 1672612,
+    "min": 1659942,
+    "max": 1685376
+   }
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap",
+   "size": 4096,
+   "runs": 5,
+   "p50_ns": {
+    "median": 10958,
+    "min": 10333,
+    "max": 11209
+   },
+   "p99_ns": {
+    "median": 15875,
+    "min": 12833,
+    "max": 933000
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap_spin",
+   "size": 4096,
+   "runs": 5,
+   "records_per_s": {
+    "median": 2778948,
+    "min": 2736660,
+    "max": 2802434
+   }
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap_spin",
+   "size": 4096,
+   "runs": 5,
+   "p50_ns": {
+    "median": 375,
+    "min": 375,
+    "max": 375
+   },
+   "p99_ns": {
+    "median": 1084,
+    "min": 959,
+    "max": 1250
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "pipe",
+   "size": 4096,
+   "runs": 5,
+   "records_per_s": {
+    "median": 2221317,
+    "min": 2085459,
+    "max": 2234193
+   }
+  },
+  {
+   "test": "latency",
+   "way": "pipe",
+   "size": 4096,
+   "runs": 5,
+   "p50_ns": {
+    "median": 10709,
+    "min": 10375,
+    "max": 11083
+   },
+   "p99_ns": {
+    "median": 15500,
+    "min": 15292,
+    "max": 280250
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "shm_eventfd",
+   "size": 4096,
+   "runs": 5,
+   "records_per_s": {
+    "median": 6187824,
+    "min": 6108034,
+    "max": 6233183
+   }
+  },
+  {
+   "test": "latency",
+   "way": "shm_eventfd",
+   "size": 4096,
+   "runs": 5,
+   "p50_ns": {
+    "median": 10792,
+    "min": 10500,
+    "max": 11042
+   },
+   "p99_ns": {
+    "median": 15875,
+    "min": 15416,
+    "max": 150166
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "shm_spin",
+   "size": 4096,
+   "runs": 5,
+   "records_per_s": {
+    "median": 6194861,
+    "min": 6023952,
+    "max": 6310027
+   }
+  },
+  {
+   "test": "latency",
+   "way": "shm_spin",
+   "size": 4096,
+   "runs": 5,
+   "p50_ns": {
+    "median": 125,
+    "min": 125,
+    "max": 125
+   },
+   "p99_ns": {
+    "median": 1000,
+    "min": 875,
+    "max": 2708
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read",
+   "size": 4096,
+   "runs": 5,
+   "records_per_s": {
+    "median": 2510317,
+    "min": 2506987,
+    "max": 2511376
+   }
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read",
+   "size": 4096,
+   "runs": 5,
+   "p50_ns": {
+    "median": 36625,
+    "min": 9042,
+    "max": 38083
+   },
+   "p99_ns": {
+    "median": 84000,
+    "min": 15500,
+    "max": 94083
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read64",
+   "size": 4096,
+   "runs": 5,
+   "records_per_s": {
+    "median": 3580684,
+    "min": 3571534,
+    "max": 3583751
+   }
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read64",
+   "size": 4096,
+   "runs": 5,
+   "p50_ns": {
+    "median": 36166,
+    "min": 25500,
+    "max": 36958
+   },
+   "p99_ns": {
+    "median": 75625,
+    "min": 71875,
+    "max": 83250
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap",
+   "size": 4096,
+   "runs": 5,
+   "records_per_s": {
+    "median": 6264957,
+    "min": 6199922,
+    "max": 6351277
+   }
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap",
+   "size": 4096,
+   "runs": 5,
+   "p50_ns": {
+    "median": 7833,
+    "min": 7334,
+    "max": 33708
+   },
+   "p99_ns": {
+    "median": 13500,
+    "min": 13083,
+    "max": 83750
+   }
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap_spin",
+   "size": 4096,
+   "runs": 5,
+   "records_per_s": {
+    "median": 6272833,
+    "min": 6190823,
+    "max": 6382952
+   }
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap_spin",
+   "size": 4096,
+   "runs": 5,
+   "p50_ns": {
+    "median": 250,
+    "min": 208,
+    "max": 250
+   },
+   "p99_ns": {
+    "median": 584,
+    "min": 292,
+    "max": 625
+   }
+  }
+ ],
+ "runs": [
+  {
+   "test": "throughput",
+   "way": "write_read",
+   "size": 64,
+   "slots": 16384,
+   "records": 1224704,
+   "seconds": 0.3,
+   "records_per_s": 4081762,
+   "receiver_user_s": 0.115,
+   "receiver_system_s": 0.22
+  },
+  {
+   "test": "latency",
+   "way": "write_read",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 10417,
+   "p99_ns": 15375,
+   "max_ns": 54458
+  },
+  {
+   "test": "throughput",
+   "way": "write_read64",
+   "size": 64,
+   "slots": 16384,
+   "records": 1161216,
+   "seconds": 0.3,
+   "records_per_s": 3869956,
+   "receiver_user_s": 0.072,
+   "receiver_system_s": 0.251
+  },
+  {
+   "test": "latency",
+   "way": "write_read64",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 10708,
+   "p99_ns": 15417,
+   "max_ns": 25083
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap",
+   "size": 64,
+   "slots": 16384,
+   "records": 1222912,
+   "seconds": 0.3,
+   "records_per_s": 4076152,
+   "receiver_user_s": 0.038,
+   "receiver_system_s": 0.254
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 10708,
+   "p99_ns": 15750,
+   "max_ns": 358792
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap_spin",
+   "size": 64,
+   "slots": 16384,
+   "records": 1490176,
+   "seconds": 0.3,
+   "records_per_s": 4966968,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap_spin",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 167,
+   "p99_ns": 3917,
+   "max_ns": 1310542
+  },
+  {
+   "test": "throughput",
+   "way": "pipe",
+   "size": 64,
+   "slots": 16384,
+   "records": 1340416,
+   "seconds": 0.3,
+   "records_per_s": 4468001,
+   "receiver_user_s": 0.1,
+   "receiver_system_s": 0.248
+  },
+  {
+   "test": "latency",
+   "way": "pipe",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 10208,
+   "p99_ns": 15500,
+   "max_ns": 48958
+  },
+  {
+   "test": "throughput",
+   "way": "shm_eventfd",
+   "size": 64,
+   "slots": 16384,
+   "records": 1413632,
+   "seconds": 0.3,
+   "records_per_s": 4711257,
+   "receiver_user_s": 0.086,
+   "receiver_system_s": 0.228
+  },
+  {
+   "test": "latency",
+   "way": "shm_eventfd",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 10167,
+   "p99_ns": 14958,
+   "max_ns": 50500
+  },
+  {
+   "test": "throughput",
+   "way": "shm_spin",
+   "size": 64,
+   "slots": 16384,
+   "records": 5446656,
+   "seconds": 0.3,
+   "records_per_s": 18155112,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_spin",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 83,
+   "p99_ns": 625,
+   "max_ns": 8167
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read",
+   "size": 64,
+   "slots": 16384,
+   "records": 1861632,
+   "seconds": 0.3,
+   "records_per_s": 6204493,
+   "receiver_user_s": 0.091,
+   "receiver_system_s": 0.259
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 35167,
+   "p99_ns": 95083,
+   "max_ns": 2515958
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read64",
+   "size": 64,
+   "slots": 16384,
+   "records": 4128512,
+   "seconds": 0.3,
+   "records_per_s": 13761410,
+   "receiver_user_s": 0.04,
+   "receiver_system_s": 0.309
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read64",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 37041,
+   "p99_ns": 76875,
+   "max_ns": 2020209
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap",
+   "size": 64,
+   "slots": 16384,
+   "records": 5372928,
+   "seconds": 0.3,
+   "records_per_s": 17908917,
+   "receiver_user_s": 0.138,
+   "receiver_system_s": 0.211
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 10084,
+   "p99_ns": 60042,
+   "max_ns": 395291
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap_spin",
+   "size": 64,
+   "slots": 16384,
+   "records": 4988160,
+   "seconds": 0.3,
+   "records_per_s": 16626710,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap_spin",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 208,
+   "p99_ns": 292,
+   "max_ns": 2542
+  },
+  {
+   "test": "throughput",
+   "way": "write_read",
+   "size": 256,
+   "slots": 4096,
+   "records": 1177344,
+   "seconds": 0.3,
+   "records_per_s": 3924233,
+   "receiver_user_s": 0.11,
+   "receiver_system_s": 0.209
+  },
+  {
+   "test": "latency",
+   "way": "write_read",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 10583,
+   "p99_ns": 15542,
+   "max_ns": 22750
+  },
+  {
+   "test": "throughput",
+   "way": "write_read64",
+   "size": 256,
+   "slots": 4096,
+   "records": 722176,
+   "seconds": 0.3,
+   "records_per_s": 2406489,
+   "receiver_user_s": 0.035,
+   "receiver_system_s": 0.123
+  },
+  {
+   "test": "latency",
+   "way": "write_read64",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 10709,
+   "p99_ns": 15584,
+   "max_ns": 124333
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap",
+   "size": 256,
+   "slots": 4096,
+   "records": 702720,
+   "seconds": 0.3,
+   "records_per_s": 2341961,
+   "receiver_user_s": 0.063,
+   "receiver_system_s": 0.127
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 10542,
+   "p99_ns": 15542,
+   "max_ns": 137416
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap_spin",
+   "size": 256,
+   "slots": 4096,
+   "records": 1171456,
+   "seconds": 0.3,
+   "records_per_s": 3904443,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap_spin",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 209,
+   "p99_ns": 584,
+   "max_ns": 38709
+  },
+  {
+   "test": "throughput",
+   "way": "pipe",
+   "size": 256,
+   "slots": 4096,
+   "records": 1019392,
+   "seconds": 0.3,
+   "records_per_s": 3397891,
+   "receiver_user_s": 0.084,
+   "receiver_system_s": 0.262
+  },
+  {
+   "test": "latency",
+   "way": "pipe",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 10458,
+   "p99_ns": 15792,
+   "max_ns": 55875
+  },
+  {
+   "test": "throughput",
+   "way": "shm_eventfd",
+   "size": 256,
+   "slots": 4096,
+   "records": 966400,
+   "seconds": 0.3,
+   "records_per_s": 3221037,
+   "receiver_user_s": 0.065,
+   "receiver_system_s": 0.084
+  },
+  {
+   "test": "latency",
+   "way": "shm_eventfd",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 10333,
+   "p99_ns": 15416,
+   "max_ns": 68000
+  },
+  {
+   "test": "throughput",
+   "way": "shm_spin",
+   "size": 256,
+   "slots": 4096,
+   "records": 2723584,
+   "seconds": 0.3,
+   "records_per_s": 9078127,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_spin",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 84,
+   "p99_ns": 4125,
+   "max_ns": 1862667
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read",
+   "size": 256,
+   "slots": 4096,
+   "records": 1608448,
+   "seconds": 0.3,
+   "records_per_s": 5361184,
+   "receiver_user_s": 0.115,
+   "receiver_system_s": 0.235
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 5875,
+   "p99_ns": 14209,
+   "max_ns": 123375
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read64",
+   "size": 256,
+   "slots": 4096,
+   "records": 3253504,
+   "seconds": 0.3,
+   "records_per_s": 10844796,
+   "receiver_user_s": 0.07,
+   "receiver_system_s": 0.279
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read64",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 6875,
+   "p99_ns": 17625,
+   "max_ns": 83209
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap",
+   "size": 256,
+   "slots": 4096,
+   "records": 2720768,
+   "seconds": 0.3,
+   "records_per_s": 9068836,
+   "receiver_user_s": 0.135,
+   "receiver_system_s": 0.213
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 29417,
+   "p99_ns": 65458,
+   "max_ns": 217250
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap_spin",
+   "size": 256,
+   "slots": 4096,
+   "records": 3389696,
+   "seconds": 0.3,
+   "records_per_s": 11298754,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap_spin",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 208,
+   "p99_ns": 333,
+   "max_ns": 2666
+  },
+  {
+   "test": "throughput",
+   "way": "write_read",
+   "size": 1024,
+   "slots": 1024,
+   "records": 1312512,
+   "seconds": 0.3,
+   "records_per_s": 4374750,
+   "receiver_user_s": 0.127,
+   "receiver_system_s": 0.223
+  },
+  {
+   "test": "latency",
+   "way": "write_read",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 10833,
+   "p99_ns": 15458,
+   "max_ns": 272333
+  },
+  {
+   "test": "throughput",
+   "way": "write_read64",
+   "size": 1024,
+   "slots": 1024,
+   "records": 686848,
+   "seconds": 0.3,
+   "records_per_s": 2288756,
+   "receiver_user_s": 0.039,
+   "receiver_system_s": 0.135
+  },
+  {
+   "test": "latency",
+   "way": "write_read64",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 11250,
+   "p99_ns": 15792,
+   "max_ns": 34583
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap",
+   "size": 1024,
+   "slots": 1024,
+   "records": 587008,
+   "seconds": 0.3,
+   "records_per_s": 1956291,
+   "receiver_user_s": 0.067,
+   "receiver_system_s": 0.056
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 10833,
+   "p99_ns": 50000,
+   "max_ns": 6814000
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap_spin",
+   "size": 1024,
+   "slots": 1024,
+   "records": 721408,
+   "seconds": 0.3,
+   "records_per_s": 2404100,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap_spin",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 333,
+   "p99_ns": 584,
+   "max_ns": 5917
+  },
+  {
+   "test": "throughput",
+   "way": "pipe",
+   "size": 1024,
+   "slots": 1024,
+   "records": 703744,
+   "seconds": 0.3,
+   "records_per_s": 2345759,
+   "receiver_user_s": 0.043,
+   "receiver_system_s": 0.305
+  },
+  {
+   "test": "latency",
+   "way": "pipe",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 10625,
+   "p99_ns": 15250,
+   "max_ns": 128709
+  },
+  {
+   "test": "throughput",
+   "way": "shm_eventfd",
+   "size": 1024,
+   "slots": 1024,
+   "records": 6876672,
+   "seconds": 0.3,
+   "records_per_s": 22922227,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_eventfd",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 10750,
+   "p99_ns": 15416,
+   "max_ns": 66416
+  },
+  {
+   "test": "throughput",
+   "way": "shm_spin",
+   "size": 1024,
+   "slots": 1024,
+   "records": 5744128,
+   "seconds": 0.3,
+   "records_per_s": 19146522,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_spin",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 84,
+   "p99_ns": 834,
+   "max_ns": 18334
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read",
+   "size": 1024,
+   "slots": 1024,
+   "records": 1280512,
+   "seconds": 0.3,
+   "records_per_s": 4268324,
+   "receiver_user_s": 0.143,
+   "receiver_system_s": 0.207
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 7792,
+   "p99_ns": 14125,
+   "max_ns": 55000
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read64",
+   "size": 1024,
+   "slots": 1024,
+   "records": 2746112,
+   "seconds": 0.3,
+   "records_per_s": 9152982,
+   "receiver_user_s": 0.151,
+   "receiver_system_s": 0.199
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read64",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 9375,
+   "p99_ns": 12542,
+   "max_ns": 798375
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap",
+   "size": 1024,
+   "slots": 1024,
+   "records": 6095104,
+   "seconds": 0.3,
+   "records_per_s": 20316971,
+   "receiver_user_s": 0.307,
+   "receiver_system_s": 0.043
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 34500,
+   "p99_ns": 89958,
+   "max_ns": 288666
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap_spin",
+   "size": 1024,
+   "slots": 1024,
+   "records": 3923968,
+   "seconds": 0.3,
+   "records_per_s": 13079408,
+   "receiver_user_s": 0.347,
+   "receiver_system_s": 0.003
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap_spin",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 208,
+   "p99_ns": 459,
+   "max_ns": 2083
+  },
+  {
+   "test": "throughput",
+   "way": "write_read",
+   "size": 4096,
+   "slots": 256,
+   "records": 691968,
+   "seconds": 0.3,
+   "records_per_s": 2306385,
+   "receiver_user_s": 0.175,
+   "receiver_system_s": 0.175
+  },
+  {
+   "test": "latency",
+   "way": "write_read",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 11250,
+   "p99_ns": 16084,
+   "max_ns": 32208
+  },
+  {
+   "test": "throughput",
+   "way": "write_read64",
+   "size": 4096,
+   "slots": 256,
+   "records": 798464,
+   "seconds": 0.3,
+   "records_per_s": 2660724,
+   "receiver_user_s": 0.195,
+   "receiver_system_s": 0.152
+  },
+  {
+   "test": "latency",
+   "way": "write_read64",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 11333,
+   "p99_ns": 16291,
+   "max_ns": 42958
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap",
+   "size": 4096,
+   "slots": 256,
+   "records": 505856,
+   "seconds": 0.3,
+   "records_per_s": 1685376,
+   "receiver_user_s": 0.14,
+   "receiver_system_s": 0.044
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 10333,
+   "p99_ns": 12833,
+   "max_ns": 55541
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap_spin",
+   "size": 4096,
+   "slots": 256,
+   "records": 836864,
+   "seconds": 0.3,
+   "records_per_s": 2788717,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap_spin",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 375,
+   "p99_ns": 959,
+   "max_ns": 7583
+  },
+  {
+   "test": "throughput",
+   "way": "pipe",
+   "size": 4096,
+   "slots": 256,
+   "records": 667904,
+   "seconds": 0.3,
+   "records_per_s": 2225722,
+   "receiver_user_s": 0.143,
+   "receiver_system_s": 0.207
+  },
+  {
+   "test": "latency",
+   "way": "pipe",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 10375,
+   "p99_ns": 15458,
+   "max_ns": 16792
+  },
+  {
+   "test": "throughput",
+   "way": "shm_eventfd",
+   "size": 4096,
+   "slots": 256,
+   "records": 1854464,
+   "seconds": 0.3,
+   "records_per_s": 6181466,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_eventfd",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 11042,
+   "p99_ns": 150166,
+   "max_ns": 3667125
+  },
+  {
+   "test": "throughput",
+   "way": "shm_spin",
+   "size": 4096,
+   "slots": 256,
+   "records": 1858560,
+   "seconds": 0.3,
+   "records_per_s": 6194861,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_spin",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 125,
+   "p99_ns": 1000,
+   "max_ns": 15250
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read",
+   "size": 4096,
+   "slots": 256,
+   "records": 752384,
+   "seconds": 0.3,
+   "records_per_s": 2507499,
+   "receiver_user_s": 0.163,
+   "receiver_system_s": 0.187
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 38083,
+   "p99_ns": 87875,
+   "max_ns": 389375
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read64",
+   "size": 4096,
+   "slots": 256,
+   "records": 1074432,
+   "seconds": 0.3,
+   "records_per_s": 3580684,
+   "receiver_user_s": 0.194,
+   "receiver_system_s": 0.156
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read64",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 36166,
+   "p99_ns": 75625,
+   "max_ns": 990834
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap",
+   "size": 4096,
+   "slots": 256,
+   "records": 1905408,
+   "seconds": 0.3,
+   "records_per_s": 6351277,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 7791,
+   "p99_ns": 13417,
+   "max_ns": 2245375
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap_spin",
+   "size": 4096,
+   "slots": 256,
+   "records": 1915136,
+   "seconds": 0.3,
+   "records_per_s": 6382952,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap_spin",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 250,
+   "p99_ns": 625,
+   "max_ns": 1209
+  },
+  {
+   "test": "throughput",
+   "way": "write_read",
+   "size": 64,
+   "slots": 16384,
+   "records": 1211648,
+   "seconds": 0.3,
+   "records_per_s": 4038126,
+   "receiver_user_s": 0.125,
+   "receiver_system_s": 0.214
+  },
+  {
+   "test": "latency",
+   "way": "write_read",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 10875,
+   "p99_ns": 15709,
+   "max_ns": 18375
+  },
+  {
+   "test": "throughput",
+   "way": "write_read64",
+   "size": 64,
+   "slots": 16384,
+   "records": 1190144,
+   "seconds": 0.3,
+   "records_per_s": 3966921,
+   "receiver_user_s": 0.129,
+   "receiver_system_s": 0.204
+  },
+  {
+   "test": "latency",
+   "way": "write_read64",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 10917,
+   "p99_ns": 43792,
+   "max_ns": 1900542
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap",
+   "size": 64,
+   "slots": 16384,
+   "records": 1251072,
+   "seconds": 0.3,
+   "records_per_s": 4169947,
+   "receiver_user_s": 0.053,
+   "receiver_system_s": 0.239
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 10458,
+   "p99_ns": 13750,
+   "max_ns": 22000
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap_spin",
+   "size": 64,
+   "slots": 16384,
+   "records": 1478656,
+   "seconds": 0.3,
+   "records_per_s": 4928536,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap_spin",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 166,
+   "p99_ns": 375,
+   "max_ns": 33833
+  },
+  {
+   "test": "throughput",
+   "way": "pipe",
+   "size": 64,
+   "slots": 16384,
+   "records": 1306368,
+   "seconds": 0.3,
+   "records_per_s": 4354120,
+   "receiver_user_s": 0.087,
+   "receiver_system_s": 0.262
+  },
+  {
+   "test": "latency",
+   "way": "pipe",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 11042,
+   "p99_ns": 15542,
+   "max_ns": 177208
+  },
+  {
+   "test": "throughput",
+   "way": "shm_eventfd",
+   "size": 64,
+   "slots": 16384,
+   "records": 1400832,
+   "seconds": 0.3,
+   "records_per_s": 4669345,
+   "receiver_user_s": 0.09,
+   "receiver_system_s": 0.22
+  },
+  {
+   "test": "latency",
+   "way": "shm_eventfd",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 10667,
+   "p99_ns": 15500,
+   "max_ns": 162209
+  },
+  {
+   "test": "throughput",
+   "way": "shm_spin",
+   "size": 64,
+   "slots": 16384,
+   "records": 5516288,
+   "seconds": 0.3,
+   "records_per_s": 18386983,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_spin",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 83,
+   "p99_ns": 875,
+   "max_ns": 11500
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read",
+   "size": 64,
+   "slots": 16384,
+   "records": 1752064,
+   "seconds": 0.3,
+   "records_per_s": 5840036,
+   "receiver_user_s": 0.099,
+   "receiver_system_s": 0.251
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 7042,
+   "p99_ns": 12500,
+   "max_ns": 60708
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read64",
+   "size": 64,
+   "slots": 16384,
+   "records": 4097536,
+   "seconds": 0.3,
+   "records_per_s": 13657596,
+   "receiver_user_s": 0.035,
+   "receiver_system_s": 0.314
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read64",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 35333,
+   "p99_ns": 87833,
+   "max_ns": 1204833
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap",
+   "size": 64,
+   "slots": 16384,
+   "records": 5228032,
+   "seconds": 0.3,
+   "records_per_s": 17426604,
+   "receiver_user_s": 0.129,
+   "receiver_system_s": 0.21
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 37083,
+   "p99_ns": 90958,
+   "max_ns": 234917
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap_spin",
+   "size": 64,
+   "slots": 16384,
+   "records": 4649216,
+   "seconds": 0.3,
+   "records_per_s": 15497120,
+   "receiver_user_s": 0.347,
+   "receiver_system_s": 0.003
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap_spin",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 208,
+   "p99_ns": 209,
+   "max_ns": 1584
+  },
+  {
+   "test": "throughput",
+   "way": "write_read",
+   "size": 256,
+   "slots": 4096,
+   "records": 1177088,
+   "seconds": 0.3,
+   "records_per_s": 3923510,
+   "receiver_user_s": 0.109,
+   "receiver_system_s": 0.215
+  },
+  {
+   "test": "latency",
+   "way": "write_read",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 10834,
+   "p99_ns": 16041,
+   "max_ns": 50166
+  },
+  {
+   "test": "throughput",
+   "way": "write_read64",
+   "size": 256,
+   "slots": 4096,
+   "records": 707072,
+   "seconds": 0.3,
+   "records_per_s": 2356346,
+   "receiver_user_s": 0.033,
+   "receiver_system_s": 0.127
+  },
+  {
+   "test": "latency",
+   "way": "write_read64",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 11083,
+   "p99_ns": 16583,
+   "max_ns": 328041
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap",
+   "size": 256,
+   "slots": 4096,
+   "records": 700672,
+   "seconds": 0.3,
+   "records_per_s": 2335049,
+   "receiver_user_s": 0.038,
+   "receiver_system_s": 0.155
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 10583,
+   "p99_ns": 15250,
+   "max_ns": 39958
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap_spin",
+   "size": 256,
+   "slots": 4096,
+   "records": 1150976,
+   "seconds": 0.3,
+   "records_per_s": 3836030,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap_spin",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 250,
+   "p99_ns": 541,
+   "max_ns": 14292
+  },
+  {
+   "test": "throughput",
+   "way": "pipe",
+   "size": 256,
+   "slots": 4096,
+   "records": 1019648,
+   "seconds": 0.3,
+   "records_per_s": 3398076,
+   "receiver_user_s": 0.061,
+   "receiver_system_s": 0.286
+  },
+  {
+   "test": "latency",
+   "way": "pipe",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 10667,
+   "p99_ns": 15125,
+   "max_ns": 24375
+  },
+  {
+   "test": "throughput",
+   "way": "shm_eventfd",
+   "size": 256,
+   "slots": 4096,
+   "records": 983808,
+   "seconds": 0.3,
+   "records_per_s": 3278885,
+   "receiver_user_s": 0.055,
+   "receiver_system_s": 0.088
+  },
+  {
+   "test": "latency",
+   "way": "shm_eventfd",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 10459,
+   "p99_ns": 15666,
+   "max_ns": 53209
+  },
+  {
+   "test": "throughput",
+   "way": "shm_spin",
+   "size": 256,
+   "slots": 4096,
+   "records": 2876672,
+   "seconds": 0.3,
+   "records_per_s": 9588282,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_spin",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 83,
+   "p99_ns": 1208,
+   "max_ns": 6958
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read",
+   "size": 256,
+   "slots": 4096,
+   "records": 1606912,
+   "seconds": 0.3,
+   "records_per_s": 5356315,
+   "receiver_user_s": 0.087,
+   "receiver_system_s": 0.263
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 35375,
+   "p99_ns": 82458,
+   "max_ns": 840291
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read64",
+   "size": 256,
+   "slots": 4096,
+   "records": 3201024,
+   "seconds": 0.3,
+   "records_per_s": 10669431,
+   "receiver_user_s": 0.068,
+   "receiver_system_s": 0.281
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read64",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 36125,
+   "p99_ns": 93417,
+   "max_ns": 1561041
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap",
+   "size": 256,
+   "slots": 4096,
+   "records": 2433792,
+   "seconds": 0.3,
+   "records_per_s": 8112473,
+   "receiver_user_s": 0.12,
+   "receiver_system_s": 0.225
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 7292,
+   "p99_ns": 41291,
+   "max_ns": 86292
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap_spin",
+   "size": 256,
+   "slots": 4096,
+   "records": 3392512,
+   "seconds": 0.3,
+   "records_per_s": 11308044,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap_spin",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 208,
+   "p99_ns": 333,
+   "max_ns": 1625
+  },
+  {
+   "test": "throughput",
+   "way": "write_read",
+   "size": 1024,
+   "slots": 1024,
+   "records": 1248768,
+   "seconds": 0.3,
+   "records_per_s": 4162095,
+   "receiver_user_s": 0.139,
+   "receiver_system_s": 0.211
+  },
+  {
+   "test": "latency",
+   "way": "write_read",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 10709,
+   "p99_ns": 15459,
+   "max_ns": 16583
+  },
+  {
+   "test": "throughput",
+   "way": "write_read64",
+   "size": 1024,
+   "slots": 1024,
+   "records": 691712,
+   "seconds": 0.3,
+   "records_per_s": 2305393,
+   "receiver_user_s": 0.037,
+   "receiver_system_s": 0.137
+  },
+  {
+   "test": "latency",
+   "way": "write_read64",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 10584,
+   "p99_ns": 15292,
+   "max_ns": 20750
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap",
+   "size": 1024,
+   "slots": 1024,
+   "records": 585472,
+   "seconds": 0.3,
+   "records_per_s": 1950881,
+   "receiver_user_s": 0.05,
+   "receiver_system_s": 0.073
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 10834,
+   "p99_ns": 15959,
+   "max_ns": 119334
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap_spin",
+   "size": 1024,
+   "slots": 1024,
+   "records": 663040,
+   "seconds": 0.3,
+   "records_per_s": 2209731,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap_spin",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 333,
+   "p99_ns": 750,
+   "max_ns": 8500
+  },
+  {
+   "test": "throughput",
+   "way": "pipe",
+   "size": 1024,
+   "slots": 1024,
+   "records": 706048,
+   "seconds": 0.3,
+   "records_per_s": 2353217,
+   "receiver_user_s": 0.039,
+   "receiver_system_s": 0.31
+  },
+  {
+   "test": "latency",
+   "way": "pipe",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 10542,
+   "p99_ns": 15209,
+   "max_ns": 51625
+  },
+  {
+   "test": "throughput",
+   "way": "shm_eventfd",
+   "size": 1024,
+   "slots": 1024,
+   "records": 6771200,
+   "seconds": 0.3,
+   "records_per_s": 22570497,
+   "receiver_user_s": 0.346,
+   "receiver_system_s": 0.004
+  },
+  {
+   "test": "latency",
+   "way": "shm_eventfd",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 10375,
+   "p99_ns": 15792,
+   "max_ns": 100875
+  },
+  {
+   "test": "throughput",
+   "way": "shm_spin",
+   "size": 1024,
+   "slots": 1024,
+   "records": 6838784,
+   "seconds": 0.3,
+   "records_per_s": 22795155,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_spin",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 84,
+   "p99_ns": 834,
+   "max_ns": 8500
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read",
+   "size": 1024,
+   "slots": 1024,
+   "records": 1293568,
+   "seconds": 0.3,
+   "records_per_s": 4311889,
+   "receiver_user_s": 0.153,
+   "receiver_system_s": 0.197
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 37500,
+   "p99_ns": 95917,
+   "max_ns": 713083
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read64",
+   "size": 1024,
+   "slots": 1024,
+   "records": 2580224,
+   "seconds": 0.3,
+   "records_per_s": 8600508,
+   "receiver_user_s": 0.153,
+   "receiver_system_s": 0.19
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read64",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 9375,
+   "p99_ns": 61167,
+   "max_ns": 1122083
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap",
+   "size": 1024,
+   "slots": 1024,
+   "records": 6599936,
+   "seconds": 0.3,
+   "records_per_s": 21999252,
+   "receiver_user_s": 0.345,
+   "receiver_system_s": 0.004
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 7917,
+   "p99_ns": 14333,
+   "max_ns": 106584
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap_spin",
+   "size": 1024,
+   "slots": 1024,
+   "records": 5358592,
+   "seconds": 0.3,
+   "records_per_s": 17861460,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap_spin",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 208,
+   "p99_ns": 333,
+   "max_ns": 1750
+  },
+  {
+   "test": "throughput",
+   "way": "write_read",
+   "size": 4096,
+   "slots": 256,
+   "records": 710912,
+   "seconds": 0.3,
+   "records_per_s": 2369446,
+   "receiver_user_s": 0.195,
+   "receiver_system_s": 0.155
+  },
+  {
+   "test": "latency",
+   "way": "write_read",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 11292,
+   "p99_ns": 23209,
+   "max_ns": 1460917
+  },
+  {
+   "test": "throughput",
+   "way": "write_read64",
+   "size": 4096,
+   "slots": 256,
+   "records": 794880,
+   "seconds": 0.3,
+   "records_per_s": 2649289,
+   "receiver_user_s": 0.17,
+   "receiver_system_s": 0.175
+  },
+  {
+   "test": "latency",
+   "way": "write_read64",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 11333,
+   "p99_ns": 17708,
+   "max_ns": 787916
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap",
+   "size": 4096,
+   "slots": 256,
+   "records": 498176,
+   "seconds": 0.3,
+   "records_per_s": 1659942,
+   "receiver_user_s": 0.12,
+   "receiver_system_s": 0.063
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 11041,
+   "p99_ns": 15583,
+   "max_ns": 19083
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap_spin",
+   "size": 4096,
+   "slots": 256,
+   "records": 833792,
+   "seconds": 0.3,
+   "records_per_s": 2778948,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap_spin",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 375,
+   "p99_ns": 959,
+   "max_ns": 7292
+  },
+  {
+   "test": "throughput",
+   "way": "pipe",
+   "size": 4096,
+   "slots": 256,
+   "records": 625664,
+   "seconds": 0.3,
+   "records_per_s": 2085459,
+   "receiver_user_s": 0.127,
+   "receiver_system_s": 0.218
+  },
+  {
+   "test": "latency",
+   "way": "pipe",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 10833,
+   "p99_ns": 280250,
+   "max_ns": 5323583
+  },
+  {
+   "test": "throughput",
+   "way": "shm_eventfd",
+   "size": 4096,
+   "slots": 256,
+   "records": 1858048,
+   "seconds": 0.3,
+   "records_per_s": 6193143,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_eventfd",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 10500,
+   "p99_ns": 15416,
+   "max_ns": 19458
+  },
+  {
+   "test": "throughput",
+   "way": "shm_spin",
+   "size": 4096,
+   "slots": 256,
+   "records": 1832704,
+   "seconds": 0.3,
+   "records_per_s": 6108858,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_spin",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 125,
+   "p99_ns": 917,
+   "max_ns": 8917
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read",
+   "size": 4096,
+   "slots": 256,
+   "records": 753152,
+   "seconds": 0.3,
+   "records_per_s": 2510460,
+   "receiver_user_s": 0.171,
+   "receiver_system_s": 0.179
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 36625,
+   "p99_ns": 84000,
+   "max_ns": 320500
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read64",
+   "size": 4096,
+   "slots": 256,
+   "records": 1075200,
+   "seconds": 0.3,
+   "records_per_s": 3583751,
+   "receiver_user_s": 0.184,
+   "receiver_system_s": 0.166
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read64",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 36875,
+   "p99_ns": 75750,
+   "max_ns": 894917
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap",
+   "size": 4096,
+   "slots": 256,
+   "records": 1890304,
+   "seconds": 0.3,
+   "records_per_s": 6300214,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 7833,
+   "p99_ns": 13500,
+   "max_ns": 65083
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap_spin",
+   "size": 4096,
+   "slots": 256,
+   "records": 1893632,
+   "seconds": 0.3,
+   "records_per_s": 6311586,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap_spin",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 209,
+   "p99_ns": 333,
+   "max_ns": 1375
+  },
+  {
+   "test": "throughput",
+   "way": "write_read",
+   "size": 64,
+   "slots": 16384,
+   "records": 1204480,
+   "seconds": 0.3,
+   "records_per_s": 4014698,
+   "receiver_user_s": 0.095,
+   "receiver_system_s": 0.241
+  },
+  {
+   "test": "latency",
+   "way": "write_read",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 10459,
+   "p99_ns": 16875,
+   "max_ns": 3526042
+  },
+  {
+   "test": "throughput",
+   "way": "write_read64",
+   "size": 64,
+   "slots": 16384,
+   "records": 1108736,
+   "seconds": 0.3,
+   "records_per_s": 3695600,
+   "receiver_user_s": 0.06,
+   "receiver_system_s": 0.25
+  },
+  {
+   "test": "latency",
+   "way": "write_read64",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 10625,
+   "p99_ns": 15291,
+   "max_ns": 24792
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap",
+   "size": 64,
+   "slots": 16384,
+   "records": 1206784,
+   "seconds": 0.3,
+   "records_per_s": 4021901,
+   "receiver_user_s": 0.06,
+   "receiver_system_s": 0.237
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 10500,
+   "p99_ns": 41917,
+   "max_ns": 546375
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap_spin",
+   "size": 64,
+   "slots": 16384,
+   "records": 1499136,
+   "seconds": 0.3,
+   "records_per_s": 4996554,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap_spin",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 167,
+   "p99_ns": 292,
+   "max_ns": 7667
+  },
+  {
+   "test": "throughput",
+   "way": "pipe",
+   "size": 64,
+   "slots": 16384,
+   "records": 1287168,
+   "seconds": 0.3,
+   "records_per_s": 4289951,
+   "receiver_user_s": 0.076,
+   "receiver_system_s": 0.273
+  },
+  {
+   "test": "latency",
+   "way": "pipe",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 10666,
+   "p99_ns": 15416,
+   "max_ns": 18875
+  },
+  {
+   "test": "throughput",
+   "way": "shm_eventfd",
+   "size": 64,
+   "slots": 16384,
+   "records": 1375488,
+   "seconds": 0.3,
+   "records_per_s": 4584521,
+   "receiver_user_s": 0.084,
+   "receiver_system_s": 0.219
+  },
+  {
+   "test": "latency",
+   "way": "shm_eventfd",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 10375,
+   "p99_ns": 15542,
+   "max_ns": 59500
+  },
+  {
+   "test": "throughput",
+   "way": "shm_spin",
+   "size": 64,
+   "slots": 16384,
+   "records": 5471744,
+   "seconds": 0.3,
+   "records_per_s": 18238551,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_spin",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 83,
+   "p99_ns": 833,
+   "max_ns": 8375
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read",
+   "size": 64,
+   "slots": 16384,
+   "records": 1756160,
+   "seconds": 0.3,
+   "records_per_s": 5853107,
+   "receiver_user_s": 0.112,
+   "receiver_system_s": 0.238
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 20750,
+   "p99_ns": 69375,
+   "max_ns": 179583
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read64",
+   "size": 64,
+   "slots": 16384,
+   "records": 4073216,
+   "seconds": 0.3,
+   "records_per_s": 13577296,
+   "receiver_user_s": 0.047,
+   "receiver_system_s": 0.302
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read64",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 7792,
+   "p99_ns": 12167,
+   "max_ns": 336792
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap",
+   "size": 64,
+   "slots": 16384,
+   "records": 5604608,
+   "seconds": 0.3,
+   "records_per_s": 18681884,
+   "receiver_user_s": 0.151,
+   "receiver_system_s": 0.196
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 34375,
+   "p99_ns": 73333,
+   "max_ns": 2829583
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap_spin",
+   "size": 64,
+   "slots": 16384,
+   "records": 5160448,
+   "seconds": 0.3,
+   "records_per_s": 17201166,
+   "receiver_user_s": 0.347,
+   "receiver_system_s": 0.003
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap_spin",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 208,
+   "p99_ns": 250,
+   "max_ns": 1083
+  },
+  {
+   "test": "throughput",
+   "way": "write_read",
+   "size": 256,
+   "slots": 4096,
+   "records": 1158144,
+   "seconds": 0.3,
+   "records_per_s": 3859846,
+   "receiver_user_s": 0.099,
+   "receiver_system_s": 0.223
+  },
+  {
+   "test": "latency",
+   "way": "write_read",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 10833,
+   "p99_ns": 15667,
+   "max_ns": 50792
+  },
+  {
+   "test": "throughput",
+   "way": "write_read64",
+   "size": 256,
+   "slots": 4096,
+   "records": 704256,
+   "seconds": 0.3,
+   "records_per_s": 2347256,
+   "receiver_user_s": 0.042,
+   "receiver_system_s": 0.118
+  },
+  {
+   "test": "latency",
+   "way": "write_read64",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 10667,
+   "p99_ns": 15416,
+   "max_ns": 161500
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap",
+   "size": 256,
+   "slots": 4096,
+   "records": 669696,
+   "seconds": 0.3,
+   "records_per_s": 2232244,
+   "receiver_user_s": 0.038,
+   "receiver_system_s": 0.152
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 10583,
+   "p99_ns": 15500,
+   "max_ns": 25042
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap_spin",
+   "size": 256,
+   "slots": 4096,
+   "records": 1180416,
+   "seconds": 0.3,
+   "records_per_s": 3934604,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap_spin",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 250,
+   "p99_ns": 2375,
+   "max_ns": 1020625
+  },
+  {
+   "test": "throughput",
+   "way": "pipe",
+   "size": 256,
+   "slots": 4096,
+   "records": 997120,
+   "seconds": 0.3,
+   "records_per_s": 3323045,
+   "receiver_user_s": 0.044,
+   "receiver_system_s": 0.305
+  },
+  {
+   "test": "latency",
+   "way": "pipe",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 10541,
+   "p99_ns": 15666,
+   "max_ns": 23833
+  },
+  {
+   "test": "throughput",
+   "way": "shm_eventfd",
+   "size": 256,
+   "slots": 4096,
+   "records": 945920,
+   "seconds": 0.3,
+   "records_per_s": 3152620,
+   "receiver_user_s": 0.056,
+   "receiver_system_s": 0.091
+  },
+  {
+   "test": "latency",
+   "way": "shm_eventfd",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 10542,
+   "p99_ns": 15458,
+   "max_ns": 85542
+  },
+  {
+   "test": "throughput",
+   "way": "shm_spin",
+   "size": 256,
+   "slots": 4096,
+   "records": 2763008,
+   "seconds": 0.3,
+   "records_per_s": 9209657,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_spin",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 83,
+   "p99_ns": 958,
+   "max_ns": 8000
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read",
+   "size": 256,
+   "slots": 4096,
+   "records": 1573120,
+   "seconds": 0.3,
+   "records_per_s": 5243125,
+   "receiver_user_s": 0.099,
+   "receiver_system_s": 0.251
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 9084,
+   "p99_ns": 14167,
+   "max_ns": 117667
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read64",
+   "size": 256,
+   "slots": 4096,
+   "records": 3123712,
+   "seconds": 0.3,
+   "records_per_s": 10412130,
+   "receiver_user_s": 0.051,
+   "receiver_system_s": 0.297
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read64",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 28417,
+   "p99_ns": 68333,
+   "max_ns": 280125
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap",
+   "size": 256,
+   "slots": 4096,
+   "records": 2691840,
+   "seconds": 0.3,
+   "records_per_s": 8972402,
+   "receiver_user_s": 0.145,
+   "receiver_system_s": 0.202
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 24792,
+   "p99_ns": 68417,
+   "max_ns": 189875
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap_spin",
+   "size": 256,
+   "slots": 4096,
+   "records": 3098624,
+   "seconds": 0.3,
+   "records_per_s": 10328691,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap_spin",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 209,
+   "p99_ns": 459,
+   "max_ns": 5708
+  },
+  {
+   "test": "throughput",
+   "way": "write_read",
+   "size": 1024,
+   "slots": 1024,
+   "records": 1245440,
+   "seconds": 0.3,
+   "records_per_s": 4150905,
+   "receiver_user_s": 0.139,
+   "receiver_system_s": 0.211
+  },
+  {
+   "test": "latency",
+   "way": "write_read",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 10750,
+   "p99_ns": 15792,
+   "max_ns": 64917
+  },
+  {
+   "test": "throughput",
+   "way": "write_read64",
+   "size": 1024,
+   "slots": 1024,
+   "records": 669184,
+   "seconds": 0.3,
+   "records_per_s": 2230302,
+   "receiver_user_s": 0.026,
+   "receiver_system_s": 0.147
+  },
+  {
+   "test": "latency",
+   "way": "write_read64",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 11250,
+   "p99_ns": 16125,
+   "max_ns": 71708
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap",
+   "size": 1024,
+   "slots": 1024,
+   "records": 571648,
+   "seconds": 0.3,
+   "records_per_s": 1905274,
+   "receiver_user_s": 0.041,
+   "receiver_system_s": 0.082
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 10625,
+   "p99_ns": 15833,
+   "max_ns": 93291
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap_spin",
+   "size": 1024,
+   "slots": 1024,
+   "records": 665344,
+   "seconds": 0.3,
+   "records_per_s": 2217114,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap_spin",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 334,
+   "p99_ns": 3250,
+   "max_ns": 25792
+  },
+  {
+   "test": "throughput",
+   "way": "pipe",
+   "size": 1024,
+   "slots": 1024,
+   "records": 970496,
+   "seconds": 0.3,
+   "records_per_s": 3234263,
+   "receiver_user_s": 0.075,
+   "receiver_system_s": 0.274
+  },
+  {
+   "test": "latency",
+   "way": "pipe",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 9875,
+   "p99_ns": 82250,
+   "max_ns": 840291
+  },
+  {
+   "test": "throughput",
+   "way": "shm_eventfd",
+   "size": 1024,
+   "slots": 1024,
+   "records": 6364928,
+   "seconds": 0.3,
+   "records_per_s": 21215979,
+   "receiver_user_s": 0.348,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_eventfd",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 10291,
+   "p99_ns": 14958,
+   "max_ns": 29625
+  },
+  {
+   "test": "throughput",
+   "way": "shm_spin",
+   "size": 1024,
+   "slots": 1024,
+   "records": 6654720,
+   "seconds": 0.3,
+   "records_per_s": 22181562,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_spin",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 83,
+   "p99_ns": 4666,
+   "max_ns": 39125
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read",
+   "size": 1024,
+   "slots": 1024,
+   "records": 1275904,
+   "seconds": 0.3,
+   "records_per_s": 4252295,
+   "receiver_user_s": 0.115,
+   "receiver_system_s": 0.234
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 4417,
+   "p99_ns": 12041,
+   "max_ns": 49375
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read64",
+   "size": 1024,
+   "slots": 1024,
+   "records": 2710016,
+   "seconds": 0.3,
+   "records_per_s": 9032886,
+   "receiver_user_s": 0.139,
+   "receiver_system_s": 0.211
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read64",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 4250,
+   "p99_ns": 10417,
+   "max_ns": 167792
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap",
+   "size": 1024,
+   "slots": 1024,
+   "records": 6501376,
+   "seconds": 0.3,
+   "records_per_s": 21671061,
+   "receiver_user_s": 0.343,
+   "receiver_system_s": 0.004
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 29708,
+   "p99_ns": 75583,
+   "max_ns": 275000
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap_spin",
+   "size": 1024,
+   "slots": 1024,
+   "records": 4198400,
+   "seconds": 0.3,
+   "records_per_s": 13993701,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap_spin",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 209,
+   "p99_ns": 417,
+   "max_ns": 1500
+  },
+  {
+   "test": "throughput",
+   "way": "write_read",
+   "size": 4096,
+   "slots": 256,
+   "records": 697344,
+   "seconds": 0.3,
+   "records_per_s": 2323955,
+   "receiver_user_s": 0.163,
+   "receiver_system_s": 0.187
+  },
+  {
+   "test": "latency",
+   "way": "write_read",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 11166,
+   "p99_ns": 31333,
+   "max_ns": 315000
+  },
+  {
+   "test": "throughput",
+   "way": "write_read64",
+   "size": 4096,
+   "slots": 256,
+   "records": 761088,
+   "seconds": 0.3,
+   "records_per_s": 2536211,
+   "receiver_user_s": 0.151,
+   "receiver_system_s": 0.191
+  },
+  {
+   "test": "latency",
+   "way": "write_read64",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 11625,
+   "p99_ns": 52292,
+   "max_ns": 146334
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap",
+   "size": 4096,
+   "slots": 256,
+   "records": 499968,
+   "seconds": 0.3,
+   "records_per_s": 1666560,
+   "receiver_user_s": 0.108,
+   "receiver_system_s": 0.076
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 11209,
+   "p99_ns": 933000,
+   "max_ns": 2684042
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap_spin",
+   "size": 4096,
+   "slots": 256,
+   "records": 828160,
+   "seconds": 0.3,
+   "records_per_s": 2760410,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap_spin",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 375,
+   "p99_ns": 1125,
+   "max_ns": 9250
+  },
+  {
+   "test": "throughput",
+   "way": "pipe",
+   "size": 4096,
+   "slots": 256,
+   "records": 657152,
+   "seconds": 0.3,
+   "records_per_s": 2190465,
+   "receiver_user_s": 0.151,
+   "receiver_system_s": 0.199
+  },
+  {
+   "test": "latency",
+   "way": "pipe",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 11083,
+   "p99_ns": 16083,
+   "max_ns": 65333
+  },
+  {
+   "test": "throughput",
+   "way": "shm_eventfd",
+   "size": 4096,
+   "slots": 256,
+   "records": 1832448,
+   "seconds": 0.3,
+   "records_per_s": 6108034,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_eventfd",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 11042,
+   "p99_ns": 16083,
+   "max_ns": 46542
+  },
+  {
+   "test": "throughput",
+   "way": "shm_spin",
+   "size": 4096,
+   "slots": 256,
+   "records": 1871104,
+   "seconds": 0.3,
+   "records_per_s": 6236439,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_spin",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 125,
+   "p99_ns": 2708,
+   "max_ns": 260625
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read",
+   "size": 4096,
+   "slots": 256,
+   "records": 753664,
+   "seconds": 0.3,
+   "records_per_s": 2511376,
+   "receiver_user_s": 0.199,
+   "receiver_system_s": 0.151
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 37833,
+   "p99_ns": 94083,
+   "max_ns": 223792
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read64",
+   "size": 4096,
+   "slots": 256,
+   "records": 1072128,
+   "seconds": 0.3,
+   "records_per_s": 3572981,
+   "receiver_user_s": 0.216,
+   "receiver_system_s": 0.134
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read64",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 28542,
+   "p99_ns": 72000,
+   "max_ns": 316375
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap",
+   "size": 4096,
+   "slots": 256,
+   "records": 1869824,
+   "seconds": 0.3,
+   "records_per_s": 6232200,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 33708,
+   "p99_ns": 69208,
+   "max_ns": 250750
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap_spin",
+   "size": 4096,
+   "slots": 256,
+   "records": 1875712,
+   "seconds": 0.3,
+   "records_per_s": 6252329,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap_spin",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 250,
+   "p99_ns": 584,
+   "max_ns": 2959
+  },
+  {
+   "test": "throughput",
+   "way": "write_read",
+   "size": 64,
+   "slots": 16384,
+   "records": 1184000,
+   "seconds": 0.3,
+   "records_per_s": 3946126,
+   "receiver_user_s": 0.124,
+   "receiver_system_s": 0.221
+  },
+  {
+   "test": "latency",
+   "way": "write_read",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 10416,
+   "p99_ns": 15083,
+   "max_ns": 18083
+  },
+  {
+   "test": "throughput",
+   "way": "write_read64",
+   "size": 64,
+   "slots": 16384,
+   "records": 1131520,
+   "seconds": 0.3,
+   "records_per_s": 3771252,
+   "receiver_user_s": 0.083,
+   "receiver_system_s": 0.238
+  },
+  {
+   "test": "latency",
+   "way": "write_read64",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 10792,
+   "p99_ns": 15625,
+   "max_ns": 98584
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap",
+   "size": 64,
+   "slots": 16384,
+   "records": 1256704,
+   "seconds": 0.3,
+   "records_per_s": 4188462,
+   "receiver_user_s": 0.072,
+   "receiver_system_s": 0.234
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 10541,
+   "p99_ns": 20042,
+   "max_ns": 1609459
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap_spin",
+   "size": 64,
+   "slots": 16384,
+   "records": 1484032,
+   "seconds": 0.3,
+   "records_per_s": 4946332,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap_spin",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 167,
+   "p99_ns": 375,
+   "max_ns": 9333
+  },
+  {
+   "test": "throughput",
+   "way": "pipe",
+   "size": 64,
+   "slots": 16384,
+   "records": 1299712,
+   "seconds": 0.3,
+   "records_per_s": 4331984,
+   "receiver_user_s": 0.087,
+   "receiver_system_s": 0.261
+  },
+  {
+   "test": "latency",
+   "way": "pipe",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 10542,
+   "p99_ns": 15500,
+   "max_ns": 70209
+  },
+  {
+   "test": "throughput",
+   "way": "shm_eventfd",
+   "size": 64,
+   "slots": 16384,
+   "records": 1360128,
+   "seconds": 0.3,
+   "records_per_s": 4533287,
+   "receiver_user_s": 0.08,
+   "receiver_system_s": 0.228
+  },
+  {
+   "test": "latency",
+   "way": "shm_eventfd",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 10500,
+   "p99_ns": 79625,
+   "max_ns": 2647083
+  },
+  {
+   "test": "throughput",
+   "way": "shm_spin",
+   "size": 64,
+   "slots": 16384,
+   "records": 5305856,
+   "seconds": 0.3,
+   "records_per_s": 17685661,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_spin",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 83,
+   "p99_ns": 2417,
+   "max_ns": 30416
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read",
+   "size": 64,
+   "slots": 16384,
+   "records": 1744128,
+   "seconds": 0.3,
+   "records_per_s": 5813708,
+   "receiver_user_s": 0.083,
+   "receiver_system_s": 0.267
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 9125,
+   "p99_ns": 13417,
+   "max_ns": 184583
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read64",
+   "size": 64,
+   "slots": 16384,
+   "records": 4152576,
+   "seconds": 0.3,
+   "records_per_s": 13841799,
+   "receiver_user_s": 0.019,
+   "receiver_system_s": 0.331
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read64",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 9125,
+   "p99_ns": 23292,
+   "max_ns": 97167
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap",
+   "size": 64,
+   "slots": 16384,
+   "records": 5527552,
+   "seconds": 0.3,
+   "records_per_s": 18424610,
+   "receiver_user_s": 0.13,
+   "receiver_system_s": 0.215
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 36584,
+   "p99_ns": 78375,
+   "max_ns": 339166
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap_spin",
+   "size": 64,
+   "slots": 16384,
+   "records": 5850112,
+   "seconds": 0.3,
+   "records_per_s": 19499899,
+   "receiver_user_s": 0.347,
+   "receiver_system_s": 0.003
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap_spin",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 208,
+   "p99_ns": 209,
+   "max_ns": 750
+  },
+  {
+   "test": "throughput",
+   "way": "write_read",
+   "size": 256,
+   "slots": 4096,
+   "records": 1174272,
+   "seconds": 0.3,
+   "records_per_s": 3913858,
+   "receiver_user_s": 0.11,
+   "receiver_system_s": 0.221
+  },
+  {
+   "test": "latency",
+   "way": "write_read",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 10916,
+   "p99_ns": 15708,
+   "max_ns": 43625
+  },
+  {
+   "test": "throughput",
+   "way": "write_read64",
+   "size": 256,
+   "slots": 4096,
+   "records": 701696,
+   "seconds": 0.3,
+   "records_per_s": 2338325,
+   "receiver_user_s": 0.026,
+   "receiver_system_s": 0.134
+  },
+  {
+   "test": "latency",
+   "way": "write_read64",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 10375,
+   "p99_ns": 46292,
+   "max_ns": 5224667
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap",
+   "size": 256,
+   "slots": 4096,
+   "records": 704000,
+   "seconds": 0.3,
+   "records_per_s": 2346541,
+   "receiver_user_s": 0.037,
+   "receiver_system_s": 0.16
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 10541,
+   "p99_ns": 21500,
+   "max_ns": 4630333
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap_spin",
+   "size": 256,
+   "slots": 4096,
+   "records": 1185792,
+   "seconds": 0.3,
+   "records_per_s": 3952534,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap_spin",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 250,
+   "p99_ns": 625,
+   "max_ns": 10583
+  },
+  {
+   "test": "throughput",
+   "way": "pipe",
+   "size": 256,
+   "slots": 4096,
+   "records": 1003520,
+   "seconds": 0.3,
+   "records_per_s": 3344643,
+   "receiver_user_s": 0.044,
+   "receiver_system_s": 0.301
+  },
+  {
+   "test": "latency",
+   "way": "pipe",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 10458,
+   "p99_ns": 15333,
+   "max_ns": 65584
+  },
+  {
+   "test": "throughput",
+   "way": "shm_eventfd",
+   "size": 256,
+   "slots": 4096,
+   "records": 962560,
+   "seconds": 0.3,
+   "records_per_s": 3207997,
+   "receiver_user_s": 0.064,
+   "receiver_system_s": 0.08
+  },
+  {
+   "test": "latency",
+   "way": "shm_eventfd",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 10666,
+   "p99_ns": 15458,
+   "max_ns": 47042
+  },
+  {
+   "test": "throughput",
+   "way": "shm_spin",
+   "size": 256,
+   "slots": 4096,
+   "records": 2736640,
+   "seconds": 0.3,
+   "records_per_s": 9121599,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_spin",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 83,
+   "p99_ns": 1042,
+   "max_ns": 11959
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read",
+   "size": 256,
+   "slots": 4096,
+   "records": 1601280,
+   "seconds": 0.3,
+   "records_per_s": 5336791,
+   "receiver_user_s": 0.111,
+   "receiver_system_s": 0.239
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 26750,
+   "p99_ns": 61667,
+   "max_ns": 147750
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read64",
+   "size": 256,
+   "slots": 4096,
+   "records": 2975744,
+   "seconds": 0.3,
+   "records_per_s": 9918372,
+   "receiver_user_s": 0.07,
+   "receiver_system_s": 0.279
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read64",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 27375,
+   "p99_ns": 72000,
+   "max_ns": 245459
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap",
+   "size": 256,
+   "slots": 4096,
+   "records": 2973696,
+   "seconds": 0.3,
+   "records_per_s": 9912052,
+   "receiver_user_s": 0.146,
+   "receiver_system_s": 0.202
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 35084,
+   "p99_ns": 77459,
+   "max_ns": 500166
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap_spin",
+   "size": 256,
+   "slots": 4096,
+   "records": 2827776,
+   "seconds": 0.3,
+   "records_per_s": 9425720,
+   "receiver_user_s": 0.347,
+   "receiver_system_s": 0.003
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap_spin",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 208,
+   "p99_ns": 292,
+   "max_ns": 3000
+  },
+  {
+   "test": "throughput",
+   "way": "write_read",
+   "size": 1024,
+   "slots": 1024,
+   "records": 1280768,
+   "seconds": 0.3,
+   "records_per_s": 4268589,
+   "receiver_user_s": 0.107,
+   "receiver_system_s": 0.243
+  },
+  {
+   "test": "latency",
+   "way": "write_read",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 10834,
+   "p99_ns": 16625,
+   "max_ns": 72125
+  },
+  {
+   "test": "throughput",
+   "way": "write_read64",
+   "size": 1024,
+   "slots": 1024,
+   "records": 679424,
+   "seconds": 0.3,
+   "records_per_s": 2264412,
+   "receiver_user_s": 0.063,
+   "receiver_system_s": 0.112
+  },
+  {
+   "test": "latency",
+   "way": "write_read64",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 11084,
+   "p99_ns": 15916,
+   "max_ns": 59208
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap",
+   "size": 1024,
+   "slots": 1024,
+   "records": 581632,
+   "seconds": 0.3,
+   "records_per_s": 1938061,
+   "receiver_user_s": 0.049,
+   "receiver_system_s": 0.073
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 10667,
+   "p99_ns": 15625,
+   "max_ns": 168750
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap_spin",
+   "size": 1024,
+   "slots": 1024,
+   "records": 664832,
+   "seconds": 0.3,
+   "records_per_s": 2215846,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap_spin",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 333,
+   "p99_ns": 666,
+   "max_ns": 14042
+  },
+  {
+   "test": "throughput",
+   "way": "pipe",
+   "size": 1024,
+   "slots": 1024,
+   "records": 701952,
+   "seconds": 0.3,
+   "records_per_s": 2339053,
+   "receiver_user_s": 0.063,
+   "receiver_system_s": 0.283
+  },
+  {
+   "test": "latency",
+   "way": "pipe",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 10875,
+   "p99_ns": 48166,
+   "max_ns": 4082000
+  },
+  {
+   "test": "throughput",
+   "way": "shm_eventfd",
+   "size": 1024,
+   "slots": 1024,
+   "records": 6564096,
+   "seconds": 0.3,
+   "records_per_s": 21879968,
+   "receiver_user_s": 0.346,
+   "receiver_system_s": 0.004
+  },
+  {
+   "test": "latency",
+   "way": "shm_eventfd",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 10542,
+   "p99_ns": 17250,
+   "max_ns": 548750
+  },
+  {
+   "test": "throughput",
+   "way": "shm_spin",
+   "size": 1024,
+   "slots": 1024,
+   "records": 6011904,
+   "seconds": 0.3,
+   "records_per_s": 20039165,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_spin",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 83,
+   "p99_ns": 833,
+   "max_ns": 5791
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read",
+   "size": 1024,
+   "slots": 1024,
+   "records": 1295872,
+   "seconds": 0.3,
+   "records_per_s": 4318863,
+   "receiver_user_s": 0.121,
+   "receiver_system_s": 0.23
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 38334,
+   "p99_ns": 78709,
+   "max_ns": 235750
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read64",
+   "size": 1024,
+   "slots": 1024,
+   "records": 2747392,
+   "seconds": 0.3,
+   "records_per_s": 9157556,
+   "receiver_user_s": 0.159,
+   "receiver_system_s": 0.191
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read64",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 37125,
+   "p99_ns": 103292,
+   "max_ns": 802583
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap",
+   "size": 1024,
+   "slots": 1024,
+   "records": 4513792,
+   "seconds": 0.3,
+   "records_per_s": 15045817,
+   "receiver_user_s": 0.302,
+   "receiver_system_s": 0.046
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 33667,
+   "p99_ns": 65291,
+   "max_ns": 785458
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap_spin",
+   "size": 1024,
+   "slots": 1024,
+   "records": 6270976,
+   "seconds": 0.3,
+   "records_per_s": 20902635,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap_spin",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 208,
+   "p99_ns": 333,
+   "max_ns": 1875
+  },
+  {
+   "test": "throughput",
+   "way": "write_read",
+   "size": 4096,
+   "slots": 256,
+   "records": 704768,
+   "seconds": 0.3,
+   "records_per_s": 2349016,
+   "receiver_user_s": 0.167,
+   "receiver_system_s": 0.183
+  },
+  {
+   "test": "latency",
+   "way": "write_read",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 11417,
+   "p99_ns": 88625,
+   "max_ns": 690625
+  },
+  {
+   "test": "throughput",
+   "way": "write_read64",
+   "size": 4096,
+   "slots": 256,
+   "records": 795136,
+   "seconds": 0.3,
+   "records_per_s": 2649873,
+   "receiver_user_s": 0.202,
+   "receiver_system_s": 0.145
+  },
+  {
+   "test": "latency",
+   "way": "write_read64",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 10958,
+   "p99_ns": 15875,
+   "max_ns": 105708
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap",
+   "size": 4096,
+   "slots": 256,
+   "records": 504320,
+   "seconds": 0.3,
+   "records_per_s": 1680561,
+   "receiver_user_s": 0.129,
+   "receiver_system_s": 0.054
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 10709,
+   "p99_ns": 15875,
+   "max_ns": 52083
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap_spin",
+   "size": 4096,
+   "slots": 256,
+   "records": 840960,
+   "seconds": 0.3,
+   "records_per_s": 2802434,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap_spin",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 375,
+   "p99_ns": 1084,
+   "max_ns": 26084
+  },
+  {
+   "test": "throughput",
+   "way": "pipe",
+   "size": 4096,
+   "slots": 256,
+   "records": 666624,
+   "seconds": 0.3,
+   "records_per_s": 2221317,
+   "receiver_user_s": 0.175,
+   "receiver_system_s": 0.175
+  },
+  {
+   "test": "latency",
+   "way": "pipe",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 10709,
+   "p99_ns": 15500,
+   "max_ns": 52542
+  },
+  {
+   "test": "throughput",
+   "way": "shm_eventfd",
+   "size": 4096,
+   "slots": 256,
+   "records": 1870080,
+   "seconds": 0.3,
+   "records_per_s": 6233183,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_eventfd",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 10792,
+   "p99_ns": 15875,
+   "max_ns": 83875
+  },
+  {
+   "test": "throughput",
+   "way": "shm_spin",
+   "size": 4096,
+   "slots": 256,
+   "records": 1893120,
+   "seconds": 0.3,
+   "records_per_s": 6310027,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_spin",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 125,
+   "p99_ns": 1000,
+   "max_ns": 11500
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read",
+   "size": 4096,
+   "slots": 256,
+   "records": 752128,
+   "seconds": 0.3,
+   "records_per_s": 2506987,
+   "receiver_user_s": 0.183,
+   "receiver_system_s": 0.167
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 34000,
+   "p99_ns": 66292,
+   "max_ns": 426333
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read64",
+   "size": 4096,
+   "slots": 256,
+   "records": 1071616,
+   "seconds": 0.3,
+   "records_per_s": 3571534,
+   "receiver_user_s": 0.198,
+   "receiver_system_s": 0.152
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read64",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 36958,
+   "p99_ns": 83250,
+   "max_ns": 357667
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap",
+   "size": 4096,
+   "slots": 256,
+   "records": 1860096,
+   "seconds": 0.3,
+   "records_per_s": 6199922,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 9417,
+   "p99_ns": 83750,
+   "max_ns": 244333
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap_spin",
+   "size": 4096,
+   "slots": 256,
+   "records": 1881856,
+   "seconds": 0.3,
+   "records_per_s": 6272833,
+   "receiver_user_s": 0.346,
+   "receiver_system_s": 0.004
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap_spin",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 208,
+   "p99_ns": 292,
+   "max_ns": 1125
+  },
+  {
+   "test": "throughput",
+   "way": "write_read",
+   "size": 64,
+   "slots": 16384,
+   "records": 1205504,
+   "seconds": 0.3,
+   "records_per_s": 4017786,
+   "receiver_user_s": 0.104,
+   "receiver_system_s": 0.236
+  },
+  {
+   "test": "latency",
+   "way": "write_read",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 10958,
+   "p99_ns": 16000,
+   "max_ns": 51625
+  },
+  {
+   "test": "throughput",
+   "way": "write_read64",
+   "size": 64,
+   "slots": 16384,
+   "records": 1124608,
+   "seconds": 0.3,
+   "records_per_s": 3748124,
+   "receiver_user_s": 0.089,
+   "receiver_system_s": 0.225
+  },
+  {
+   "test": "latency",
+   "way": "write_read64",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 10959,
+   "p99_ns": 15666,
+   "max_ns": 22458
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap",
+   "size": 64,
+   "slots": 16384,
+   "records": 1256960,
+   "seconds": 0.3,
+   "records_per_s": 4189632,
+   "receiver_user_s": 0.053,
+   "receiver_system_s": 0.253
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 10917,
+   "p99_ns": 15542,
+   "max_ns": 18875
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap_spin",
+   "size": 64,
+   "slots": 16384,
+   "records": 1518848,
+   "seconds": 0.3,
+   "records_per_s": 5062237,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap_spin",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 166,
+   "p99_ns": 8125,
+   "max_ns": 1344416
+  },
+  {
+   "test": "throughput",
+   "way": "pipe",
+   "size": 64,
+   "slots": 16384,
+   "records": 1305856,
+   "seconds": 0.3,
+   "records_per_s": 4352549,
+   "receiver_user_s": 0.079,
+   "receiver_system_s": 0.27
+  },
+  {
+   "test": "latency",
+   "way": "pipe",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 10458,
+   "p99_ns": 15000,
+   "max_ns": 16375
+  },
+  {
+   "test": "throughput",
+   "way": "shm_eventfd",
+   "size": 64,
+   "slots": 16384,
+   "records": 1354752,
+   "seconds": 0.3,
+   "records_per_s": 4515699,
+   "receiver_user_s": 0.108,
+   "receiver_system_s": 0.201
+  },
+  {
+   "test": "latency",
+   "way": "shm_eventfd",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 10292,
+   "p99_ns": 15125,
+   "max_ns": 68667
+  },
+  {
+   "test": "throughput",
+   "way": "shm_spin",
+   "size": 64,
+   "slots": 16384,
+   "records": 5085184,
+   "seconds": 0.3,
+   "records_per_s": 16950256,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_spin",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 83,
+   "p99_ns": 625,
+   "max_ns": 4708
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read",
+   "size": 64,
+   "slots": 16384,
+   "records": 1764096,
+   "seconds": 0.3,
+   "records_per_s": 5880020,
+   "receiver_user_s": 0.091,
+   "receiver_system_s": 0.259
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 30625,
+   "p99_ns": 94916,
+   "max_ns": 4014208
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read64",
+   "size": 64,
+   "slots": 16384,
+   "records": 4040704,
+   "seconds": 0.3,
+   "records_per_s": 13468407,
+   "receiver_user_s": 0.032,
+   "receiver_system_s": 0.318
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read64",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 7750,
+   "p99_ns": 13833,
+   "max_ns": 91375
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap",
+   "size": 64,
+   "slots": 16384,
+   "records": 5282560,
+   "seconds": 0.3,
+   "records_per_s": 17608286,
+   "receiver_user_s": 0.122,
+   "receiver_system_s": 0.227
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 8417,
+   "p99_ns": 11333,
+   "max_ns": 47875
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap_spin",
+   "size": 64,
+   "slots": 16384,
+   "records": 6028800,
+   "seconds": 0.3,
+   "records_per_s": 20095690,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap_spin",
+   "size": 64,
+   "slots": 16384,
+   "samples": 2000,
+   "p50_ns": 167,
+   "p99_ns": 250,
+   "max_ns": 2250
+  },
+  {
+   "test": "throughput",
+   "way": "write_read",
+   "size": 256,
+   "slots": 4096,
+   "records": 1167872,
+   "seconds": 0.3,
+   "records_per_s": 3892267,
+   "receiver_user_s": 0.089,
+   "receiver_system_s": 0.24
+  },
+  {
+   "test": "latency",
+   "way": "write_read",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 10375,
+   "p99_ns": 15166,
+   "max_ns": 20542
+  },
+  {
+   "test": "throughput",
+   "way": "write_read64",
+   "size": 256,
+   "slots": 4096,
+   "records": 709376,
+   "seconds": 0.3,
+   "records_per_s": 2363791,
+   "receiver_user_s": 0.031,
+   "receiver_system_s": 0.131
+  },
+  {
+   "test": "latency",
+   "way": "write_read64",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 10291,
+   "p99_ns": 15333,
+   "max_ns": 39625
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap",
+   "size": 256,
+   "slots": 4096,
+   "records": 704512,
+   "seconds": 0.3,
+   "records_per_s": 2347877,
+   "receiver_user_s": 0.032,
+   "receiver_system_s": 0.167
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 10167,
+   "p99_ns": 15000,
+   "max_ns": 43209
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap_spin",
+   "size": 256,
+   "slots": 4096,
+   "records": 1209344,
+   "seconds": 0.3,
+   "records_per_s": 4030823,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap_spin",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 250,
+   "p99_ns": 625,
+   "max_ns": 15792
+  },
+  {
+   "test": "throughput",
+   "way": "pipe",
+   "size": 256,
+   "slots": 4096,
+   "records": 1009408,
+   "seconds": 0.3,
+   "records_per_s": 3364168,
+   "receiver_user_s": 0.059,
+   "receiver_system_s": 0.288
+  },
+  {
+   "test": "latency",
+   "way": "pipe",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 10542,
+   "p99_ns": 16750,
+   "max_ns": 36709
+  },
+  {
+   "test": "throughput",
+   "way": "shm_eventfd",
+   "size": 256,
+   "slots": 4096,
+   "records": 944640,
+   "seconds": 0.3,
+   "records_per_s": 3148457,
+   "receiver_user_s": 0.046,
+   "receiver_system_s": 0.101
+  },
+  {
+   "test": "latency",
+   "way": "shm_eventfd",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 10333,
+   "p99_ns": 15084,
+   "max_ns": 65958
+  },
+  {
+   "test": "throughput",
+   "way": "shm_spin",
+   "size": 256,
+   "slots": 4096,
+   "records": 2535936,
+   "seconds": 0.3,
+   "records_per_s": 8452767,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_spin",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 84,
+   "p99_ns": 1042,
+   "max_ns": 4167
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read",
+   "size": 256,
+   "slots": 4096,
+   "records": 1595648,
+   "seconds": 0.3,
+   "records_per_s": 5318356,
+   "receiver_user_s": 0.125,
+   "receiver_system_s": 0.226
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 7167,
+   "p99_ns": 13792,
+   "max_ns": 166916
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read64",
+   "size": 256,
+   "slots": 4096,
+   "records": 3147520,
+   "seconds": 0.3,
+   "records_per_s": 10491553,
+   "receiver_user_s": 0.044,
+   "receiver_system_s": 0.305
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read64",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 8458,
+   "p99_ns": 13875,
+   "max_ns": 46833
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap",
+   "size": 256,
+   "slots": 4096,
+   "records": 2459136,
+   "seconds": 0.3,
+   "records_per_s": 8196715,
+   "receiver_user_s": 0.117,
+   "receiver_system_s": 0.231
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 7334,
+   "p99_ns": 13041,
+   "max_ns": 310833
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap_spin",
+   "size": 256,
+   "slots": 4096,
+   "records": 3596032,
+   "seconds": 0.3,
+   "records_per_s": 11986394,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap_spin",
+   "size": 256,
+   "slots": 4096,
+   "samples": 2000,
+   "p50_ns": 208,
+   "p99_ns": 250,
+   "max_ns": 1750
+  },
+  {
+   "test": "throughput",
+   "way": "write_read",
+   "size": 1024,
+   "slots": 1024,
+   "records": 1278208,
+   "seconds": 0.3,
+   "records_per_s": 4260232,
+   "receiver_user_s": 0.159,
+   "receiver_system_s": 0.191
+  },
+  {
+   "test": "latency",
+   "way": "write_read",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 10875,
+   "p99_ns": 15917,
+   "max_ns": 57250
+  },
+  {
+   "test": "throughput",
+   "way": "write_read64",
+   "size": 1024,
+   "slots": 1024,
+   "records": 677888,
+   "seconds": 0.3,
+   "records_per_s": 2259348,
+   "receiver_user_s": 0.052,
+   "receiver_system_s": 0.119
+  },
+  {
+   "test": "latency",
+   "way": "write_read64",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 10750,
+   "p99_ns": 15583,
+   "max_ns": 104291
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap",
+   "size": 1024,
+   "slots": 1024,
+   "records": 581632,
+   "seconds": 0.3,
+   "records_per_s": 1938038,
+   "receiver_user_s": 0.063,
+   "receiver_system_s": 0.058
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 10625,
+   "p99_ns": 15667,
+   "max_ns": 37625
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap_spin",
+   "size": 1024,
+   "slots": 1024,
+   "records": 671488,
+   "seconds": 0.3,
+   "records_per_s": 2237719,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap_spin",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 333,
+   "p99_ns": 792,
+   "max_ns": 10250
+  },
+  {
+   "test": "throughput",
+   "way": "pipe",
+   "size": 1024,
+   "slots": 1024,
+   "records": 919808,
+   "seconds": 0.3,
+   "records_per_s": 3065878,
+   "receiver_user_s": 0.099,
+   "receiver_system_s": 0.25
+  },
+  {
+   "test": "latency",
+   "way": "pipe",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 10583,
+   "p99_ns": 15708,
+   "max_ns": 60750
+  },
+  {
+   "test": "throughput",
+   "way": "shm_eventfd",
+   "size": 1024,
+   "slots": 1024,
+   "records": 7062272,
+   "seconds": 0.3,
+   "records_per_s": 23540223,
+   "receiver_user_s": 0.346,
+   "receiver_system_s": 0.004
+  },
+  {
+   "test": "latency",
+   "way": "shm_eventfd",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 10417,
+   "p99_ns": 15625,
+   "max_ns": 46250
+  },
+  {
+   "test": "throughput",
+   "way": "shm_spin",
+   "size": 1024,
+   "slots": 1024,
+   "records": 6386944,
+   "seconds": 0.3,
+   "records_per_s": 21289207,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_spin",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 83,
+   "p99_ns": 792,
+   "max_ns": 1958
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read",
+   "size": 1024,
+   "slots": 1024,
+   "records": 1291520,
+   "seconds": 0.3,
+   "records_per_s": 4304167,
+   "receiver_user_s": 0.143,
+   "receiver_system_s": 0.207
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 29208,
+   "p99_ns": 72875,
+   "max_ns": 400833
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read64",
+   "size": 1024,
+   "slots": 1024,
+   "records": 2708224,
+   "seconds": 0.3,
+   "records_per_s": 9027233,
+   "receiver_user_s": 0.132,
+   "receiver_system_s": 0.218
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read64",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 38375,
+   "p99_ns": 82167,
+   "max_ns": 544542
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap",
+   "size": 1024,
+   "slots": 1024,
+   "records": 5816064,
+   "seconds": 0.3,
+   "records_per_s": 19386845,
+   "receiver_user_s": 0.327,
+   "receiver_system_s": 0.02
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 8125,
+   "p99_ns": 49500,
+   "max_ns": 241750
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap_spin",
+   "size": 1024,
+   "slots": 1024,
+   "records": 4841728,
+   "seconds": 0.3,
+   "records_per_s": 16139078,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap_spin",
+   "size": 1024,
+   "slots": 1024,
+   "samples": 2000,
+   "p50_ns": 209,
+   "p99_ns": 333,
+   "max_ns": 1459
+  },
+  {
+   "test": "throughput",
+   "way": "write_read",
+   "size": 4096,
+   "slots": 256,
+   "records": 694272,
+   "seconds": 0.3,
+   "records_per_s": 2314120,
+   "receiver_user_s": 0.191,
+   "receiver_system_s": 0.159
+  },
+  {
+   "test": "latency",
+   "way": "write_read",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 10958,
+   "p99_ns": 16500,
+   "max_ns": 63375
+  },
+  {
+   "test": "throughput",
+   "way": "write_read64",
+   "size": 4096,
+   "slots": 256,
+   "records": 796928,
+   "seconds": 0.3,
+   "records_per_s": 2655969,
+   "receiver_user_s": 0.171,
+   "receiver_system_s": 0.175
+  },
+  {
+   "test": "latency",
+   "way": "write_read64",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 11583,
+   "p99_ns": 16459,
+   "max_ns": 46000
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap",
+   "size": 4096,
+   "slots": 256,
+   "records": 502016,
+   "seconds": 0.3,
+   "records_per_s": 1672612,
+   "receiver_user_s": 0.131,
+   "receiver_system_s": 0.052
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 10958,
+   "p99_ns": 16667,
+   "max_ns": 186125
+  },
+  {
+   "test": "throughput",
+   "way": "write_mmap_spin",
+   "size": 4096,
+   "slots": 256,
+   "records": 821248,
+   "seconds": 0.3,
+   "records_per_s": 2736660,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "write_mmap_spin",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 375,
+   "p99_ns": 1250,
+   "max_ns": 18958
+  },
+  {
+   "test": "throughput",
+   "way": "pipe",
+   "size": 4096,
+   "slots": 256,
+   "records": 670464,
+   "seconds": 0.3,
+   "records_per_s": 2234193,
+   "receiver_user_s": 0.155,
+   "receiver_system_s": 0.195
+  },
+  {
+   "test": "latency",
+   "way": "pipe",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 10417,
+   "p99_ns": 15292,
+   "max_ns": 39083
+  },
+  {
+   "test": "throughput",
+   "way": "shm_eventfd",
+   "size": 4096,
+   "slots": 256,
+   "records": 1856512,
+   "seconds": 0.3,
+   "records_per_s": 6187824,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_eventfd",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 10750,
+   "p99_ns": 15709,
+   "max_ns": 36916
+  },
+  {
+   "test": "throughput",
+   "way": "shm_spin",
+   "size": 4096,
+   "slots": 256,
+   "records": 1807360,
+   "seconds": 0.3,
+   "records_per_s": 6023952,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "shm_spin",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 125,
+   "p99_ns": 875,
+   "max_ns": 5667
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read",
+   "size": 4096,
+   "slots": 256,
+   "records": 753152,
+   "seconds": 0.3,
+   "records_per_s": 2510317,
+   "receiver_user_s": 0.159,
+   "receiver_system_s": 0.191
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 9042,
+   "p99_ns": 15500,
+   "max_ns": 115208
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_read64",
+   "size": 4096,
+   "slots": 256,
+   "records": 1075200,
+   "seconds": 0.3,
+   "records_per_s": 3583207,
+   "receiver_user_s": 0.198,
+   "receiver_system_s": 0.152
+  },
+  {
+   "test": "latency",
+   "way": "kernel_read64",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 25500,
+   "p99_ns": 71875,
+   "max_ns": 468750
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap",
+   "size": 4096,
+   "slots": 256,
+   "records": 1879552,
+   "seconds": 0.3,
+   "records_per_s": 6264957,
+   "receiver_user_s": 0.35,
+   "receiver_system_s": 0.0
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 7334,
+   "p99_ns": 13083,
+   "max_ns": 46625
+  },
+  {
+   "test": "throughput",
+   "way": "kernel_mmap_spin",
+   "size": 4096,
+   "slots": 256,
+   "records": 1857280,
+   "seconds": 0.3,
+   "records_per_s": 6190823,
+   "receiver_user_s": 0.348,
+   "receiver_system_s": 0.003
+  },
+  {
+   "test": "latency",
+   "way": "kernel_mmap_spin",
+   "size": 4096,
+   "slots": 256,
+   "samples": 2000,
+   "p50_ns": 250,
+   "p99_ns": 584,
+   "max_ns": 917
+  }
+ ]
+}

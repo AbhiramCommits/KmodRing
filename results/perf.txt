@@ -1,0 +1,42 @@
+guest: 6.12.122+deb13-arm64 #1 SMP Debian 6.12.122-1 (2026-12-15) aarch64, 4 CPUs
+   <not supported>      cycles                                                                
+   <not supported>      instructions                                                          
+== write_read
+    26.89%  [k] do_idle
+    15.03%  [.] __internal_syscall_cancel
+    14.44%  [k] el0_svc
+     9.35%  [k] kmodring_write
+     5.13%  [k] kmodring_read
+     4.32%  [k] arch_counter_get_cntvct
+     4.13%  [k] invoke_syscall
+     3.58%  [k] fdget_pos
+     2.21%  [k] find_vmap_area
+     2.07%  [.] __kernel_clock_gettime
+     1.32%  [.] got_throughput
+     1.23%  [k] kmodring_peek
+== pipe
+    23.67%  [k] do_idle
+    17.88%  [k] mutex_unlock
+    12.42%  [k] el0_svc
+    10.90%  [.] __internal_syscall_cancel
+     9.54%  [k] mutex_spin_on_owner
+     4.09%  [k] __mutex_lock.constprop.0
+     3.54%  [k] invoke_syscall
+     2.86%  [k] fdget_pos
+     1.58%  [.] __kernel_clock_gettime
+     1.09%  [.] got_throughput
+     0.83%  [k] pipe_write
+     0.79%  [k] mutex_lock
+== kernel_mmap
+    24.86%  [k] kmodring_flood
+    21.05%  [k] do_idle
+    12.12%  [k] arch_counter_get_cntvct
+     9.34%  [k] el0_svc
+     8.70%  [.] __internal_syscall_cancel
+     4.09%  [.] got_throughput
+     3.97%  [k] kmodring_empty
+     1.93%  [k] fput
+     1.91%  [k] memset
+     1.90%  [.] recv_mmap
+     1.64%  [k] invoke_syscall
+     1.53%  [k] fdget

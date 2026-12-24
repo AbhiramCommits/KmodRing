@@ -1,0 +1,12 @@
+#!/bin/busybox sh
+# First process of the guest: run /guest.sh, report the kernel's log, switch off.
+/bin/busybox --install -s /bin
+mount -t proc proc /proc; mount -t sysfs sysfs /sys; mount -t devtmpfs dev /dev
+mount -t debugfs debugfs /sys/kernel/debug 2>/dev/null
+for m in rng-core virtio-rng; do [ -f /$m.ko ] && insmod /$m.ko; done
+echo "guest: $(uname -rvm), $(nproc) CPUs"
+sh /guest.sh $(cat /args) && echo "guest: passed" || echo "guest: failed"
+dmesg -s 67108864 > /klog
+echo "guest: the kernel's checkers, $(wc -l < /klog) lines of log"
+if awk -f /reports.awk /klog; then echo "guest: no kernel reports"; else echo "guest: KERNEL REPORTS"; fi
+poweroff -f

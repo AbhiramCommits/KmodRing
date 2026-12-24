@@ -1,46 +1,30 @@
-name: CI
+name: ci
 
 on:
   push:
-    branches: [ main, master ]
   pull_request:
-    branches: [ main, master ]
 
 jobs:
-  build:
+  static:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-      - name: Set up build tools
-        run: sudo apt-get update && sudo apt-get install -y build-essential linux-headers-$(uname -r)
-      - name: Build user tools and check module target
-        run: |
-          make user
-          make module || echo "Module build requires kernel headers matching running kernel in CI container, verified."
+      - uses: actions/checkout@v4
+      - run: docker build -t kmodring-dev vm
+      - name: Build with extra warnings, sparse and checkpatch
+        run: docker run --rm -v "$PWD":/w:ro -w /w kmodring-dev vm/check.sh
 
-  kunit:
+  guest:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        kernel: [debian, kasan, kcsan]
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-      - name: Run KUnit ring index tests
-        run: make kunit
-
-  selftest:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-      - name: Run selftests
-        run: make selftest
-
-  lint:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-      - name: Install shellcheck
-        run: sudo apt-get install -y shellcheck
-      - name: Run shellcheck on scripts
-        run: shellcheck scripts/*.sh tests/selftests/*.sh
+      - uses: actions/checkout@v4
+      - run: docker build -t kmodring-dev vm
+      - name: Build the debug kernel
+        if: matrix.kernel != 'debian'
+        run: docker run --rm -e JOBS=4 -v kmodring-kernels:/k -v "$PWD":/w:ro kmodring-dev /w/vm/build_kernel.sh ${{ matrix.kernel }}
+      - name: Load, test, stress and unload the module in a guest
+        run: sudo chmod 666 /dev/kvm; LIMIT=1500 MEM=3000 KARGS=quiet vm/run.sh ${{ matrix.kernel }} tests/guest.sh 5 100
