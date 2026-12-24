@@ -3,8 +3,8 @@
 A Linux kernel module with a ring buffer that a process can map and read in place. Records come from
 `write()`, a timer in softirq context, or a kernel thread. One reader at a time.
 
-Tested on Linux 6.12.122 in virtual machines with 4 CPUs (arm64, on an Apple M3). Not tested on a physical
-machine or any other kernel version.
+Tested on Linux 6.12.122 in virtual machines with 4 CPUs: arm64 on an Apple M3, where the numbers below come
+from, and x86-64 in CI. Not tested on a physical machine or any other kernel version.
 
 How it works: [docs/design.md](docs/design.md). User interface: [one header](include/uapi/kmodring_uapi.h).
 
