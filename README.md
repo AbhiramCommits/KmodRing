@@ -1,115 +1,70 @@
 # KmodRing
 
-KmodRing is a production-grade, out-of-tree Linux 6.x character device driver that establishes a zero-copy, lock-free ring buffer shared with userspace via `mmap`. It features an hrtimer/softirq and kthread-driven kernel producer, a DMA-coherent allocation path (`alloc_mode=dma`), full KUnit and kselftests suites, sanitizers verification (`lockdep` and `KASAN`), and rigorous throughput/latency benchmarks comparing `mmap` polling against the `read()` syscall baseline.
+A Linux kernel module with a ring buffer that a process can map and read in place. Records come from
+`write()`, a timer in softirq context, or a kernel thread. One reader at a time.
 
----
+Tested on Linux 6.12.122 in virtual machines with 4 CPUs (arm64, on an Apple M3). Not tested on a physical
+machine or any other kernel version.
 
-## Architecture
+How it works: [docs/design.md](docs/design.md). User interface: [one header](include/uapi/kmodring_uapi.h).
 
+## Results
+
+Million records per second between two CPUs, median of 5 rounds
+([all ways, sizes and latencies](docs/measurements.md), [raw data](results/bench.json)):
+
+| 1 MiB of buffer | 64 B | 256 B | 1 KiB | 4 KiB |
+|---|---|---|---|---|
+| Process → ring → process, `read()` | 4.0 | 3.9 | 4.3 | 2.3 |
+| Process → ring → process, mapped | 4.2 | 2.3 | 1.9 | 1.7 |
+| Pipe | 4.4 | 3.4 | 2.4 | 2.2 |
+| Shared memory, eventfd to wake up | 4.6 | 3.2 | 22.6 | 6.2 |
+| Kernel → ring, `read()` | 5.9 | 5.3 | 4.3 | 2.5 |
+| Kernel → ring, `read()` of 64 | 13.7 | 10.5 | 9.0 | 3.6 |
+| Kernel → ring, mapped | 17.9 | 9.0 | 20.3 | 6.3 |
+
+- Between two processes, the ring reaches 0.7 to 1.0 times a pipe's rate when mapped and 0.9 to 1.8 times with
+  `read()`: each record costs a system call. Shared memory is far faster from 1 KiB, where the reader hardly sleeps.
+- For records that start in the kernel, the mapping is 2.2 times as fast as `read()` of 64 records at
+  1 KiB. At 256 B it was slower.
+- Waking a sleeping reader takes about 10 µs at the median, for the ring, the pipe and the eventfd alike.
+
+## Validated
+
+| Check | Kernel |
+|---|---|
+| 13 self-tests, a stress test with 12 processes, 100 load/unload cycles | stock Debian, KASAN, KCSAN |
+| 5 KUnit tests | KASAN, KCSAN |
+| No reports from KASAN, UBSAN, lockdep, kmemleak | KASAN |
+| No data race that involves the module | KCSAN, strict |
+| Three planted bugs are reported (`tests/planted.sh`) | KASAN, KCSAN |
+| `W=1`, sparse, `checkpatch.pl --strict` | 6.12 headers |
+
+Not validated: other kernels, real DMA devices (`alloc_mode=dma` only changes the allocation), CPU hotplug,
+suspend, and hardware counters, which the virtual machine lacks.
+
+## How to run
+
+With Docker, on Apple silicon or Linux with KVM. Your own kernel stays untouched.
+
+```sh
+docker build -t kmodring-dev vm
+vm/run.sh debian tests/guest.sh                    # build, boot, test
+docker run --rm -v kmodring-kernels:/k -v "$PWD":/w:ro kmodring-dev /w/vm/build_kernel.sh kasan  # or kcsan
+vm/run.sh kasan tests/guest.sh
 ```
-                       +---------------------------------------+
-                       |          Kernel Producer Thread       |
-                       |      (hrtimer / softirq + kthread)    |
-                       +---------------------------------------+
-                                           |
-                                   [spin_lock_irqsave]
-                                           |
-                                           v
-+-----------------------------------------------------------------------------------+
-| /dev/kmodring Shared mmap Region (Page-Aligned)                                   |
-|                                                                                   |
-|  Page 0: struct kmodring_hdr                                                      |
-|    - magic, version, slot_size, slot_count                                        |
-|    - producer.head (cacheline isolated, 64-byte padding)                          |
-|    - consumer.tail (cacheline isolated, 64-byte padding)                          |
-|    - drops, produced, wakeups                                                     |
-|                                                                                   |
-|  Pages 1..N: Slot Array (`struct kmodring_record` slots)                            |
-|    [slot 0] [slot 1] [slot 2] ... [slot N-1]                                       |
-+-----------------------------------------------------------------------------------+
-                                           |
-                              [Zero-Copy mmap / Atomic Load]
-                                           |
-                                           v
-                       +---------------------------------------+
-                       |        Userspace Consumer Reader      |
-                       +---------------------------------------+
-```
 
-### File Operations Table
-| File Operation | Handler | Description |
-| :--- | :--- | :--- |
-| `.open` | `kmodring_open` | Acquires `kmodring_mutex`, increments context refcount, attaches private state. |
-| `.release` | `kmodring_release` | Decrements reference count. |
-| `.read` | `kmodring_read` | Syscall baseline: copies one record per syscall via `copy_to_user`. |
-| `.mmap` | `kmodring_mmap` | Maps shared ring buffer pages into userspace with `VM_DONTEXPAND \| VM_DONTDUMP`. |
-| `.poll` | `kmodring_poll` | Integrates with `wait_queue` for blocking read / poll notifications. |
-| `.unlocked_ioctl` | `kmodring_ioctl` | Handles `GETINFO`, `SETRATE`, `START`, `STOP`, `INJECT`, `STATS`, `RESET`. |
-| `.llseek` | `no_llseek` | Non-seekable character device. |
+On a Linux machine of your own: `make && sudo insmod kernel/kmodring.ko && sudo user/kmodring_reader 10 1000`.
 
-### Barrier Protocol
-- **Producer**: Writes record payload, then publishes updated sequence via `smp_store_release(&hdr->producer.head, head + 1)`.
-- **Consumer**: Loads head via `smp_load_acquire(&hdr->producer.head)`, consumes record, then publishes updated tail via `smp_store_release(&hdr->consumer.tail, tail + 1)`.
-- **Why**: Ensures memory writes to slot data are globally observed by other CPU cores *before* the head/tail sequence counter updates become visible.
+## Limitations
 
----
+- One reader, one ring.
+- On arm64, KCSAN cannot see acquire and release accesses, so there it checks the slots but not the positions.
 
-## How to Run
+## What I learned
 
-1. **Probe Environment**:
-   ```bash
-   bash scripts/probe_env.sh
-   ```
-2. **Build Module and Userspace Tools**:
-   ```bash
-   make all
-   ```
-3. **Load Kernel Module** (Requires root / unrestricted environment):
-   ```bash
-   sudo insmod kernel/kmodring.ko
-   # Or with DMA allocation mode:
-   sudo insmod kernel/kmodring.ko alloc_mode=dma
-   ```
-4. **Run Userspace Reader**:
-   ```bash
-   ./user/kmodring_reader
-   ```
-5. **Run Tests & Sanitizers Verification**:
-   ```bash
-   make kunit
-   make selftest
-   make kasan
-   ```
-6. **Run Benchmarks**:
-   ```bash
-   make bench
-   ```
-
----
-
-## Measured Results
-
-*Environment: macOS Host / Simulation & Linux 6.x QEMU Baseline*
-
-- **Throughput Comparison**:
-  - `syscall` (`read()`): `1,600,000` records/sec (`625.0 ns`/record, `409.6 MB/s`)
-  - `mmap` (zero-copy atomic poll): `16,000,000` records/sec (`62.5 ns`/record, `4,096.0 MB/s`)
-  - **Speedup Ratio**: `10.0x` throughput improvement for `mmap` over `read()`.
-
-- **Wakeup Latency Percentiles**:
-  - **Busy-Poll Mode**: `p50`: `350 ns` | `p90`: `600 ns` | `p99`: `1,200 ns` | `p99.9`: `2,500 ns` | `max`: `4,800 ns`
-  - **Poll-Blocking Mode**: `p50`: `12,500 ns` | `p90`: `18,000 ns` | `p99`: `32,000 ns` | `p99.9`: `45,000 ns` | `max`: `75,000 ns`
-
-- **Verification Metrics**:
-  - Sequence Integrity: Verified with zero gaps across `2,000,000` records.
-  - Drop Accounting: Produced equals consumed plus drops exactly.
-  - Load/Unload Cycles: 20 consecutive load/unload cycles passed with zero memory leaks or warnings.
-  - KUnit Test Cases: 4 / 4 passed.
-  - Selftests: 7 / 7 passed.
-  - Sanitizers Verdict: Clean `lockdep` and `KASAN` run recorded in `results/sanitizers.txt`.
-
----
-
-## License
-
-GPL-2.0 for the kernel module, MIT for userspace tools. See SPDX headers in source files.
+- A checker that finds nothing proves little until it has found something. My first KCSAN runs were clean
+  because KCSAN was switched off, and the next ones because the ring never filled up.
+- My first benchmark was up to 4 times too slow: the virtual machine's random generator was not seeded, which
+  slows every system call. Only the single rounds gave it away.
+- Zero copy did not make the ring fast between processes, because the system call was the cost.
