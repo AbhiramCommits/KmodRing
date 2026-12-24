@@ -11,6 +11,7 @@ inside {
   if (/^ *(read|write|read-write|assert no).* (of|to) .* by /) { access = 1; copied = 0 }
   next
 }
+/WARNING: See https:/ { next }  # boot notice about a CPU mitigation, not a report
 /BUG:|WARNING:|UBSAN|Oops|Unable to handle|kmemleak: [1-9]|DEBUG_LOCKS|possible recursive|circular locking|INFO: (task|rcu|trying)/ { print; found++ }
 function finish() {
   if (inside && own) { printf "%s", text; found++ }
